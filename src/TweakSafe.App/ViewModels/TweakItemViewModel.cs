@@ -11,9 +11,10 @@ public sealed class TweakItemViewModel : ObservableObject
     private TweakState _state;
     private bool _isChecked;
 
-    public TweakItemViewModel(Tweak tweak, TweakState state)
+    public TweakItemViewModel(Tweak tweak, TweakState state, int order)
     {
         Tweak = tweak;
+        Order = order;
         _state = state;
         _isChecked = state == TweakState.On;
         L.PropertyChanged += (_, _) => RaiseTexts();
@@ -22,6 +23,8 @@ public sealed class TweakItemViewModel : ObservableObject
     public event EventHandler? PendingChanged;
 
     public Tweak Tweak { get; }
+    /// <summary>Position in the catalog (category, then risk, then id). Used as the list's sort key.</summary>
+    public int Order { get; }
     public bool IsModerate => Tweak.Risk == RiskLevel.Moderate;
     public bool IsRecommended => Tweak.Recommended;
     public bool IsSupported => _state != TweakState.Unsupported;

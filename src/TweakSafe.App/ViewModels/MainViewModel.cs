@@ -39,7 +39,7 @@ public sealed class MainViewModel : ObservableObject
         _engine = new TweakEngine(new WindowsRegistry(), new SnapshotStore(SnapshotStore.DefaultFolder), WindowsInfo.Build);
 
         Tweaks = new ObservableCollection<TweakItemViewModel>(
-            _catalog.Select(t => new TweakItemViewModel(t, _engine.GetState(t))));
+            _catalog.Select((t, i) => new TweakItemViewModel(t, _engine.GetState(t), i)));
         foreach (var t in Tweaks)
             t.PendingChanged += (_, _) => RaisePending();
 
@@ -64,7 +64,9 @@ public sealed class MainViewModel : ObservableObject
         TweaksView = CollectionViewSource.GetDefaultView(Tweaks);
         TweaksView.Filter = o => o is TweakItemViewModel t && IsVisible(t);
         // Tweaks that don't apply to this Windows version go to the end of the list.
+        // The sort is not stable, so the catalog order is the second key.
         TweaksView.SortDescriptions.Add(new SortDescription(nameof(TweakItemViewModel.IsSupported), ListSortDirection.Descending));
+        TweaksView.SortDescriptions.Add(new SortDescription(nameof(TweakItemViewModel.Order), ListSortDirection.Ascending));
         if (TweaksView is ListCollectionView lcv) lcv.IsLiveSorting = false;
         UpdateCounts();
         LoadHistory();
