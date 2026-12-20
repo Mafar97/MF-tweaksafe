@@ -15,6 +15,11 @@ public partial class MainWindow : Window, IDialogs
         InitializeComponent();
         _vm = new MainViewModel(this);
         DataContext = _vm;
+        SyncNavSelection();
+        _vm.PropertyChanged += (_, e) =>
+        {
+            if (e.PropertyName == nameof(MainViewModel.SelectedNav)) SyncNavSelection();
+        };
 
         // Ctrl+F jumps to the search box.
         CommandBindings.Add(new CommandBinding(ApplicationCommands.Find, (_, _) =>
@@ -39,12 +44,21 @@ public partial class MainWindow : Window, IDialogs
         Top = area.Top + (area.Height - Height) / 2;
     }
 
-    /// <summary>The menu is two lists (categories, and history/about); only one item may look selected.</summary>
+    /// <summary>
+    /// The menu is two lists (categories, and history/about). Selection is kept here instead of a
+    /// binding, so only one item can ever look selected.
+    /// </summary>
     private void OnNavSelectionChanged(object sender, SelectionChangedEventArgs e)
     {
-        if (e.AddedItems.Count == 0) return;
-        var other = ReferenceEquals(sender, MainNav) ? FooterNav : MainNav;
-        other.SelectedItem = null;
+        if (e.AddedItems.Count == 0 || e.AddedItems[0] is not NavItemViewModel item) return;
+        _vm.SelectedNav = item;
+    }
+
+    private void SyncNavSelection()
+    {
+        var current = _vm.SelectedNav;
+        MainNav.SelectedItem = _vm.NavItems.Contains(current) ? current : null;
+        FooterNav.SelectedItem = _vm.FooterNavItems.Contains(current) ? current : null;
     }
 
     protected override void OnClosing(CancelEventArgs e)

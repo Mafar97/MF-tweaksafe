@@ -102,7 +102,7 @@
         <Setter Property="ItemTemplate">
             <Setter.Value>
                 <DataTemplate>
-                    <Grid Margin="4,6" AutomationProperties.Name="{Binding Name}">
+                    <Grid Margin="2,1" AutomationProperties.Name="{Binding Name}">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="28" />
                             <ColumnDefinition Width="*" />

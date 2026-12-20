@@ -14,7 +14,7 @@
 
     <Grid>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="264" />
+            <ColumnDefinition Width="280" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
@@ -23,7 +23,7 @@
             <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="20,20,16,16">
                 <Image Source="/MFTweakSafe;component/Assets/logo.png" Width="36" Height="36"
                        RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="MF TweakSafe" />
-                <StackPanel Margin="10,0,0,0" VerticalAlignment="Center">
+                <StackPanel Margin="10,0,0,0" VerticalAlignment="Center" Width="190">
                     <TextBlock FontSize="17" FontWeight="SemiBold">
                         <Run Text="MF" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" FontWeight="Bold" />
                         <Run Text="TweakSafe" />
@@ -53,7 +53,7 @@
                     </StackPanel>
                 </Border>
                 <ListBox x:Name="FooterNav" Style="{StaticResource NavList}" ItemsSource="{Binding FooterNavItems}" SelectionChanged="OnNavSelectionChanged"
-                         SelectedItem="{Binding SelectedNav}" Margin="0,0,0,12"
+                         Margin="0,0,0,12"
                          AutomationProperties.Name="{Binding [nav.menu], Source={x:Static loc:Loc.Instance}}" />
                 <Label Target="{Binding ElementName=LanguageBox}" Padding="0,0,0,4"
                        Content="{Binding [nav.language], Source={x:Static loc:Loc.Instance}}" />
@@ -63,7 +63,6 @@
             </StackPanel>
 
             <ListBox x:Name="MainNav" Style="{StaticResource NavList}" ItemsSource="{Binding NavItems}" Margin="16,0" SelectionChanged="OnNavSelectionChanged"
-                     SelectedItem="{Binding SelectedNav}"
                      AutomationProperties.Name="{Binding [nav.categories], Source={x:Static loc:Loc.Instance}}" />
         </DockPanel>
 

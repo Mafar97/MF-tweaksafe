@@ -28,6 +28,19 @@ Most "debloaters" are scary: they run a script, change hundreds of things, and t
 - Optional **Windows restore point** before applying.
 - **Built-in updates**: when a new release is out, an *Update now* button downloads it, checks its SHA-256 against the release's `SHA256SUMS.txt` and restarts. This is the app's only network call (a plain request to the GitHub Releases API, no data about your PC) and it can be turned off on the About page.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Pick tweaks: nothing changes yet](https://github.com/Mafar97/MF-tweaksafe/blob/screenshots/en/04-recommended-selected.png?raw=true) | ![Moderate tweaks always say what you lose](https://github.com/Mafar97/MF-tweaksafe/blob/screenshots/en/03b-gaming-moderate.png?raw=true) |
+| *Pick tweaks: nothing changes yet* | *Moderate tweaks always say what you lose* |
+
+![Review every registry value before applying](https://github.com/Mafar97/MF-tweaksafe/blob/screenshots/en/05-review.png?raw=true)
+
+*Review every registry value before applying*
+
+<sub>Taken automatically by CI on a clean Windows 11 runner (tools/screenshots).</sub>
+
 ## What it will never touch
 
 This is enforced in code ([`SafetyGuard.cs`](src/TweakSafe.Core/Safety/SafetyGuard.cs)), checked when tweaks load *and* right before every write, and covered by tests:

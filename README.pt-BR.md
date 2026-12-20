@@ -27,6 +27,19 @@ A maioria dos "debloaters" assusta: roda um script, muda centenas de coisas e n�
 - **Ponto de restauração do Windows** opcional antes de aplicar.
 - **Atualização com 1 clique**: quando sai uma versão nova, o botão *Atualizar agora* baixa, confere o SHA-256 com o `SHA256SUMS.txt` da versão e reabre o app. É a única conexão que o app faz (só consulta os Releases do GitHub, sem enviar dados do PC) e pode ser desligada em Sobre.
 
+## Capturas de tela
+
+| | |
+|---|---|
+| ![Escolha os ajustes: nada muda ainda](https://github.com/Mafar97/MF-tweaksafe/blob/screenshots/pt-BR/04-recommended-selected.png?raw=true) | ![Ajustes Moderados sempre dizem o que você perde](https://github.com/Mafar97/MF-tweaksafe/blob/screenshots/pt-BR/03b-gaming-moderate.png?raw=true) |
+| *Escolha os ajustes: nada muda ainda* | *Ajustes Moderados sempre dizem o que você perde* |
+
+![Revise cada valor do Registro antes de aplicar](https://github.com/Mafar97/MF-tweaksafe/blob/screenshots/pt-BR/05-review.png?raw=true)
+
+*Revise cada valor do Registro antes de aplicar*
+
+<sub>Tiradas automaticamente pelo CI em um Windows 11 limpo (tools/screenshots).</sub>
+
 ## O que ele nunca mexe
 
 Isso está no código ([`SafetyGuard.cs`](src/TweakSafe.Core/Safety/SafetyGuard.cs)), é verificado ao carregar os ajustes *e* antes de cada escrita, e tem testes:
