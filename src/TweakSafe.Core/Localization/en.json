@@ -91,5 +91,16 @@
   "info.allRecommended": "All recommended tweaks are already on or selected.",
   "info.recommendedSelected": "{0} recommended tweaks selected. Review and apply when ready.",
   "info.welcome": "Welcome! Flipping a switch doesn't change anything right away.",
-  "info.welcomeDetail": "Pick tweaks (or use \"Select recommended\"), then click \"Review and apply\" to see every change first. Everything can be undone in History."
+  "info.welcomeDetail": "Pick tweaks (or use \"Select recommended\"), then click \"Review and apply\" to see every change first. Everything can be undone in History.",
+  "update.title": "Updates",
+  "update.available": "Version {0} is available",
+  "update.install": "Update now",
+  "update.notes": "What's new",
+  "update.downloading": "Downloading and verifying the update… The app will reopen by itself.",
+  "update.failed": "Couldn't update: {0}",
+  "update.upToDate": "You're on the latest version ({0}).",
+  "update.checkFailed": "Couldn't check for updates right now. Check your internet connection and try again.",
+  "update.checkNow": "Check for updates now",
+  "update.autoCheck": "Check for updates when the app opens",
+  "update.privacy": "It only reads the project's GitHub Releases page. No data about your PC is sent. The download is checked against its SHA-256 hash before installing."
 }

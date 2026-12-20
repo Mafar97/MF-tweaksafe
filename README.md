@@ -26,6 +26,7 @@ Most "debloaters" are scary: they run a script, change hundreds of things, and t
 - **Undo is one click**: right after applying, from *History* for any past change, or *Restore everything to original*.
 - **If Windows refuses a single write, everything is rolled back** and nothing stays half-applied.
 - Optional **Windows restore point** before applying.
+- **Built-in updates**: when a new release is out, an *Update now* button downloads it, checks its SHA-256 against the release's `SHA256SUMS.txt` and restarts. This is the app's only network call (a plain request to the GitHub Releases API, no data about your PC) and it can be turned off on the About page.
 
 ## What it will never touch
 
@@ -37,7 +38,7 @@ This is enforced in code ([`SafetyGuard.cs`](src/TweakSafe.Core/Safety/SafetyGua
 - Anything under `HKLM\SYSTEM` (drivers, services, boot)
 - Installed apps and the Microsoft Store (it removes **no** apps, not even Edge)
 - File associations, startup programs, Winlogon
-- No "registry cleaner", no services disabled, no scheduled tasks deleted, nothing downloaded, no telemetry of its own.
+- No "registry cleaner", no services disabled, no scheduled tasks deleted, no telemetry of its own.
 
 ## Only two risk levels
 

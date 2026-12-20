@@ -91,5 +91,16 @@
   "info.allRecommended": "Todos os ajustes recomendados já estão ativos ou marcados.",
   "info.recommendedSelected": "{0} ajustes recomendados marcados. Revise e aplique quando quiser.",
   "info.welcome": "Bem-vindo! Ligar uma chave não muda nada na hora.",
-  "info.welcomeDetail": "Escolha os ajustes (ou use \"Marcar recomendados\"), depois clique em \"Revisar e aplicar\" para ver cada mudança antes. Tudo pode ser desfeito no Histórico."
+  "info.welcomeDetail": "Escolha os ajustes (ou use \"Marcar recomendados\"), depois clique em \"Revisar e aplicar\" para ver cada mudança antes. Tudo pode ser desfeito no Histórico.",
+  "update.title": "Atualizações",
+  "update.available": "Nova versão {0} disponível",
+  "update.install": "Atualizar agora",
+  "update.notes": "Ver novidades",
+  "update.downloading": "Baixando e verificando a atualização… O app reabre sozinho.",
+  "update.failed": "Não foi possível atualizar: {0}",
+  "update.upToDate": "Você já está na versão mais recente ({0}).",
+  "update.checkFailed": "Não foi possível procurar atualizações agora. Verifique a internet e tente de novo.",
+  "update.checkNow": "Procurar atualizações agora",
+  "update.autoCheck": "Procurar atualizações ao abrir o app",
+  "update.privacy": "Só consulta a página de versões do projeto no GitHub. Nenhum dado do seu PC é enviado. O arquivo baixado é conferido pelo hash SHA-256 antes de instalar."
 }

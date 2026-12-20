@@ -11,6 +11,7 @@ public sealed class AppSettings
     public bool SafeOnly { get; set; }
     public bool CreateRestorePoint { get; set; } = true;
     public bool FirstRunDone { get; set; }
+    public bool CheckForUpdates { get; set; } = true;
 
     private static string FilePath => Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MF TweakSafe", "settings.json");

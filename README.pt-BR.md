@@ -25,6 +25,7 @@ A maioria dos "debloaters" assusta: roda um script, muda centenas de coisas e n�
 - **Desfazer é 1 clique**: logo depois de aplicar, no *Histórico* para qualquer mudança antiga, ou em *Restaurar tudo ao original*.
 - **Se o Windows recusar uma única escrita, tudo é revertido**: nada fica pela metade.
 - **Ponto de restauração do Windows** opcional antes de aplicar.
+- **Atualização com 1 clique**: quando sai uma versão nova, o botão *Atualizar agora* baixa, confere o SHA-256 com o `SHA256SUMS.txt` da versão e reabre o app. É a única conexão que o app faz (só consulta os Releases do GitHub, sem enviar dados do PC) e pode ser desligada em Sobre.
 
 ## O que ele nunca mexe
 
@@ -36,7 +37,7 @@ Isso está no código ([`SafetyGuard.cs`](src/TweakSafe.Core/Safety/SafetyGuard.
 - Nada em `HKLM\SYSTEM` (drivers, serviços, inicialização)
 - Apps instalados e a Microsoft Store (**não remove** nenhum app, nem o Edge)
 - Associações de arquivo, programas de inicialização, Winlogon
-- Sem "limpador de Registro", sem desligar serviços, sem apagar tarefas agendadas, sem baixar nada e sem telemetria própria.
+- Sem "limpador de Registro", sem desligar serviços, sem apagar tarefas agendadas e sem telemetria própria.
 
 ## Só dois níveis de risco
 

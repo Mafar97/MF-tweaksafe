@@ -27,7 +27,7 @@ public partial class MainWindow : Window, IDialogs
 
     protected override void OnClosing(CancelEventArgs e)
     {
-        if (_vm.IsBusy || !_vm.ConfirmClose())
+        if (!_vm.IsExiting && (_vm.IsBusy || !_vm.ConfirmClose()))
             e.Cancel = true;
         base.OnClosing(e);
     }

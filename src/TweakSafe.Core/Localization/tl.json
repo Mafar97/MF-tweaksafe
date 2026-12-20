@@ -91,5 +91,16 @@
   "info.allRecommended": "Naka-on o napili na ang lahat ng inirerekomendang tweak.",
   "info.recommendedSelected": "{0} inirerekomendang tweak ang napili. I-review at ilapat kapag handa ka na.",
   "info.welcome": "Maligayang pagdating! Walang agad na nagbabago kapag pinindot ang switch.",
-  "info.welcomeDetail": "Pumili ng tweak (o gamitin ang \"Piliin ang inirerekomenda\"), saka i-click ang \"I-review at ilapat\" para makita muna ang bawat pagbabago. Lahat ay puwedeng i-undo sa History."
+  "info.welcomeDetail": "Pumili ng tweak (o gamitin ang \"Piliin ang inirerekomenda\"), saka i-click ang \"I-review at ilapat\" para makita muna ang bawat pagbabago. Lahat ay puwedeng i-undo sa History.",
+  "update.title": "Mga update",
+  "update.available": "Available na ang bersyon {0}",
+  "update.install": "Mag-update ngayon",
+  "update.notes": "Ano ang bago",
+  "update.downloading": "Dina-download at bine-verify ang update… Kusang magbubukas ulit ang app.",
+  "update.failed": "Hindi ma-update: {0}",
+  "update.upToDate": "Nasa pinakabagong bersyon ka na ({0}).",
+  "update.checkFailed": "Hindi makapag-check ng update ngayon. Tingnan ang internet mo at subukan ulit.",
+  "update.checkNow": "Mag-check ng update ngayon",
+  "update.autoCheck": "Mag-check ng update pagbukas ng app",
+  "update.privacy": "Binabasa lang nito ang Releases page ng project sa GitHub. Walang ipinapadalang data tungkol sa PC mo. Sinusuri ang download gamit ang SHA-256 hash bago i-install."
 }

@@ -2,7 +2,7 @@ bin/
 obj/
 publish/
 out/
-screenshots/
+/screenshots/
 *.user
 .vs/
 .idea/

@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using System.IO;
 using System.ComponentModel;
 using System.Windows.Data;
 using System.Windows.Input;
@@ -76,6 +77,13 @@ public sealed class MainViewModel : ObservableObject
         OpenBackupsCommand = new RelayCommand(() => ExplorerService.OpenFolder(_engine.Store.Folder));
         OpenGitHubCommand = new RelayCommand(() => ExplorerService.OpenUrl(GitHubUrl));
         ClearSearchCommand = new RelayCommand(() => SearchText = "");
+        InstallUpdateCommand = new RelayCommand(async () => await InstallUpdateAsync(), () => _update is not null && !IsBusy);
+        CheckUpdatesCommand = new RelayCommand(async () => await CheckUpdatesAsync(silent: false), () => !IsBusy && !_checkingUpdates);
+        OpenReleaseNotesCommand = new RelayCommand(() => { if (_update is not null) ExplorerService.OpenUrl(_update.PageUrl); });
+
+        UpdateService.CleanUpOldVersion();
+        if (_settings.CheckForUpdates)
+            _ = CheckUpdatesAsync(silent: true);
 
         if (!_settings.FirstRunDone)
         {
@@ -91,6 +99,7 @@ public sealed class MainViewModel : ObservableObject
             RaisePending();
             LoadHistory();
             Raise(nameof(WindowsBuildText));
+            Raise(nameof(UpdateText));
         };
     }
 
@@ -415,11 +424,82 @@ public sealed class MainViewModel : ObservableObject
 
     public bool HasHistory => History.Count > 0;
 
+    // ---------- Updates ----------
+
+    public ICommand InstallUpdateCommand { get; }
+    public ICommand CheckUpdatesCommand { get; }
+    public ICommand OpenReleaseNotesCommand { get; }
+
+    private UpdateInfo? _update;
+    private bool _checkingUpdates;
+    public bool HasUpdate => _update is not null;
+    public string UpdateText => _update is null ? "" : L.Format("update.available", _update.Version.ToString(3));
+
+    public bool CheckForUpdates
+    {
+        get => _settings.CheckForUpdates;
+        set
+        {
+            if (_settings.CheckForUpdates == value) return;
+            _settings.CheckForUpdates = value;
+            _settings.Save();
+            Raise();
+        }
+    }
+
+    private async Task CheckUpdatesAsync(bool silent)
+    {
+        _checkingUpdates = true;
+        CommandManager.InvalidateRequerySuggested();
+        try
+        {
+            var result = await UpdateService.CheckAsync();
+            _update = result.Update;
+            Raise(nameof(HasUpdate));
+            Raise(nameof(UpdateText));
+            if (silent) return;
+            if (!result.Succeeded) SetBanner(BannerKind.Error, L["update.checkFailed"]);
+            else if (_update is null) SetBanner(BannerKind.Info, L.Format("update.upToDate", Version));
+        }
+        finally
+        {
+            _checkingUpdates = false;
+            CommandManager.InvalidateRequerySuggested();
+        }
+    }
+
+    private async Task InstallUpdateAsync()
+    {
+        if (_update is null) return;
+        if (PendingCount > 0 && !_dialogs.Confirm(L.Format("close.pending", PendingCount))) return;
+        IsBusy = true;
+        BusyText = L["update.downloading"];
+        try
+        {
+            await UpdateService.InstallAsync(_update);
+            IsExiting = true;
+            System.Windows.Application.Current.Shutdown();
+        }
+        catch (Exception ex) when (ex is System.Net.Http.HttpRequestException
+                                       or IOException or UnauthorizedAccessException or InvalidOperationException
+                                       or TaskCanceledException)
+        {
+            SetBanner(BannerKind.Error, L.Format("update.failed", ex.Message));
+        }
+        finally
+        {
+            IsBusy = false;
+        }
+    }
+
     // ---------- About page ----------
 
     public string BackupFolder => _engine.Store.Folder;
     public string WindowsBuildText => L.Format("about.windows", _engine.WindowsBuild);
     public string Version => typeof(MainViewModel).Assembly.GetName().Version?.ToString(3) ?? "";
+
+    /// <summary>Set when the app closes itself (after an update), so no "are you sure" is asked.</summary>
+    public bool IsExiting { get; private set; }
 
     public bool ConfirmClose() => PendingCount == 0 || _dialogs.Confirm(L.Format("close.pending", PendingCount));
 }

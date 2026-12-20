@@ -91,5 +91,16 @@
   "info.allRecommended": "おすすめの調整はすべてオンまたは選択済みです。",
   "info.recommendedSelected": "おすすめの調整を {0} 件選択しました。準備ができたら確認して適用してください。",
   "info.welcome": "ようこそ!スイッチを切り替えても、すぐには何も変わりません。",
-  "info.welcomeDetail": "調整を選び (または「おすすめを選択」を使い)、「確認して適用」で変更内容を事前に確認します。すべて履歴から元に戻せます。"
+  "info.welcomeDetail": "調整を選び (または「おすすめを選択」を使い)、「確認して適用」で変更内容を事前に確認します。すべて履歴から元に戻せます。",
+  "update.title": "更新",
+  "update.available": "バージョン {0} が利用可能です",
+  "update.install": "今すぐ更新",
+  "update.notes": "新機能を見る",
+  "update.downloading": "更新をダウンロードして確認しています…アプリは自動的に再起動します。",
+  "update.failed": "更新できませんでした: {0}",
+  "update.upToDate": "最新バージョン ({0}) を使用しています。",
+  "update.checkFailed": "現在、更新を確認できません。インターネット接続を確認して、もう一度お試しください。",
+  "update.checkNow": "今すぐ更新を確認",
+  "update.autoCheck": "アプリ起動時に更新を確認する",
+  "update.privacy": "GitHub のリリース ページを確認するだけで、PC の情報は送信しません。ダウンロードしたファイルはインストール前に SHA-256 ハッシュで検証されます。"
 }

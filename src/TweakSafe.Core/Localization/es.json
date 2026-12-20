@@ -91,5 +91,16 @@
   "info.allRecommended": "Todos los ajustes recomendados ya están activos o marcados.",
   "info.recommendedSelected": "{0} ajustes recomendados marcados. Revisa y aplica cuando quieras.",
   "info.welcome": "¡Bienvenido! Activar un interruptor no cambia nada al instante.",
-  "info.welcomeDetail": "Elige ajustes (o usa \"Marcar recomendados\"), luego pulsa \"Revisar y aplicar\" para ver cada cambio antes. Todo se puede deshacer en el Historial."
+  "info.welcomeDetail": "Elige ajustes (o usa \"Marcar recomendados\"), luego pulsa \"Revisar y aplicar\" para ver cada cambio antes. Todo se puede deshacer en el Historial.",
+  "update.title": "Actualizaciones",
+  "update.available": "Versión {0} disponible",
+  "update.install": "Actualizar ahora",
+  "update.notes": "Ver novedades",
+  "update.downloading": "Descargando y verificando la actualización… La app se volverá a abrir sola.",
+  "update.failed": "No se pudo actualizar: {0}",
+  "update.upToDate": "Ya tienes la versión más reciente ({0}).",
+  "update.checkFailed": "No se pudieron buscar actualizaciones ahora. Revisa tu conexión e inténtalo de nuevo.",
+  "update.checkNow": "Buscar actualizaciones ahora",
+  "update.autoCheck": "Buscar actualizaciones al abrir la app",
+  "update.privacy": "Solo consulta la página de versiones del proyecto en GitHub. No se envía ningún dato de tu PC. La descarga se comprueba con su hash SHA-256 antes de instalar."
 }
