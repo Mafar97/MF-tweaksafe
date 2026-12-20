@@ -34,6 +34,33 @@ function Find-Window([string] $title, [int] $timeoutSec = 30) {
     throw "Window '$title' not found"
 }
 
+function Find-OtherWindow([int] $processId, [int] $timeoutSec = 20) {
+    # Any top-level window of the app other than the main one (dialogs).
+    $deadline = (Get-Date).AddSeconds($timeoutSec)
+    while ((Get-Date) -lt $deadline) {
+        $cond = New-Object System.Windows.Automation.PropertyCondition($AE::ProcessIdProperty, $processId)
+        foreach ($w in $AE::RootElement.FindAll($TS::Children, $cond)) {
+            if ($w.Current.Name -ne "MF TweakSafe" -or $w.Current.ClassName -eq "#32770") { return $w }
+        }
+        # Owned dialogs can also appear as children of the main window.
+        foreach ($w in $script:win.FindAll($TS::Children, (New-Object System.Windows.Automation.PropertyCondition($AE::ControlTypeProperty, [System.Windows.Automation.ControlType]::Window)))) {
+            return $w
+        }
+        Start-Sleep -Milliseconds 300
+    }
+    return $null
+}
+
+function Shot-Screen([string] $name) {
+    $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+    $bmp = New-Object System.Drawing.Bitmap($b.Width, $b.Height)
+    $g = [System.Drawing.Graphics]::FromImage($bmp)
+    $g.CopyFromScreen(0, 0, 0, 0, $bmp.Size)
+    $bmp.Save((Join-Path $Out "$name.png"), [System.Drawing.Imaging.ImageFormat]::Png)
+    $g.Dispose(); $bmp.Dispose()
+    Write-Host "Saved $name.png (full screen)"
+}
+
 function Shot([System.Windows.Automation.AutomationElement] $el, [string] $name) {
     Start-Sleep -Milliseconds 900
     $r = $el.Current.BoundingRectangle
@@ -77,7 +104,8 @@ $strings = Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot "..\..\src\T
 
 $proc = Start-Process -FilePath $Exe -PassThru
 try {
-    $win = Find-Window "MF TweakSafe"
+    $script:win = Find-Window "MF TweakSafe"
+    $win = $script:win
     $win.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).SetWindowVisualState("Normal")
     Shot $win "01-welcome"
 
@@ -91,10 +119,20 @@ try {
     Invoke-Button $win $strings.'action.selectRecommended'
     Shot $win "04-recommended-selected"
 
-    Invoke-Button $win $strings.'pending.review'
-    $review = Find-Window $strings.'review.title' 15
-    Shot $review "05-review"
-    $review.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+    # Invoke from a background job: a button that opens a modal dialog can block UI Automation.
+    $reviewButton = Find-ByName $win $strings.'pending.review'
+    $rect = $reviewButton.Current.BoundingRectangle
+    [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point([int]($rect.X + $rect.Width / 2), [int]($rect.Y + $rect.Height / 2))
+    Add-Type -Namespace Native -Name Mouse -MemberDefinition '[DllImport("user32.dll")] public static extern void mouse_event(int f, int x, int y, int d, int e);'
+    [Native.Mouse]::mouse_event(0x02, 0, 0, 0, 0); [Native.Mouse]::mouse_event(0x04, 0, 0, 0, 0)
+    $review = Find-OtherWindow $proc.Id
+    if ($review) {
+        Shot $review "05-review"
+        [System.Windows.Forms.SendKeys]::SendWait("{ESC}")
+    } else {
+        Write-Warning "Review window not found"
+        Shot-Screen "05-review-missing"
+    }
 
     Invoke-Button $win $strings.'pending.discard'
     Select-Item $win $strings.'nav.history'
@@ -102,6 +140,10 @@ try {
 
     Select-Item $win $strings.'nav.about'
     Shot $win "07-about"
+}
+catch {
+    Write-Warning $_
+    Shot-Screen "99-error"
 }
 finally {
     Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue

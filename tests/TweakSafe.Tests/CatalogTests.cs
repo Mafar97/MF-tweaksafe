@@ -39,6 +39,17 @@ public class CatalogTests
     }
 
     [Fact]
+    public void No_two_tweaks_change_the_same_value()
+    {
+        var dupes = Catalog.Tweaks
+            .SelectMany(t => t.Changes.Select(c => (c.Key, Name: c.Name.ToUpperInvariant(), t.Id)))
+            .GroupBy(x => (x.Key, x.Name))
+            .Where(g => g.Count() > 1)
+            .Select(g => $"{g.Key.Key}\\{g.Key.Name}: {string.Join(", ", g.Select(x => x.Id))}");
+        Assert.Empty(dupes);
+    }
+
+    [Fact]
     public void Ids_match_file_location()
     {
         foreach (var t in Catalog.Tweaks)

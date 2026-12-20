@@ -49,7 +49,7 @@ jobs:
           path: screenshots
 
       - name: Publish screenshots to the "screenshots" branch (used by the README)
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
         shell: pwsh
         run: |
           Set-Location screenshots
