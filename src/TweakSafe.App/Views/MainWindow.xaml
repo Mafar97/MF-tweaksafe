@@ -54,7 +54,7 @@
                 </Border>
                 <ListBox Style="{StaticResource NavList}" ItemsSource="{Binding FooterNavItems}"
                          SelectedItem="{Binding SelectedNav}" Margin="0,0,0,12"
-                         AutomationProperties.Name="{Binding [nav.about], Source={x:Static loc:Loc.Instance}}" />
+                         AutomationProperties.Name="{Binding [nav.menu], Source={x:Static loc:Loc.Instance}}" />
                 <Label Target="{Binding ElementName=LanguageBox}" Padding="0,0,0,4"
                        Content="{Binding [nav.language], Source={x:Static loc:Loc.Instance}}" />
                 <ComboBox x:Name="LanguageBox" ItemsSource="{Binding Languages}" SelectedItem="{Binding SelectedLanguage}"
@@ -64,7 +64,7 @@
 
             <ListBox Style="{StaticResource NavList}" ItemsSource="{Binding NavItems}" Margin="16,0"
                      SelectedItem="{Binding SelectedNav}"
-                     AutomationProperties.Name="{Binding [nav.all], Source={x:Static loc:Loc.Instance}}" />
+                     AutomationProperties.Name="{Binding [nav.categories], Source={x:Static loc:Loc.Instance}}" />
         </DockPanel>
 
         <!-- ================= Content ================= -->

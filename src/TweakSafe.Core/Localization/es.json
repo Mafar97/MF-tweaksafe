@@ -102,5 +102,7 @@
   "update.checkFailed": "No se pudieron buscar actualizaciones ahora. Revisa tu conexión e inténtalo de nuevo.",
   "update.checkNow": "Buscar actualizaciones ahora",
   "update.autoCheck": "Buscar actualizaciones al abrir la app",
-  "update.privacy": "Solo consulta la página de versiones del proyecto en GitHub. No se envía ningún dato de tu PC. La descarga se comprueba con su hash SHA-256 antes de instalar."
+  "update.privacy": "Solo consulta la página de versiones del proyecto en GitHub. No se envía ningún dato de tu PC. La descarga se comprueba con su hash SHA-256 antes de instalar.",
+  "nav.menu": "Menú",
+  "nav.categories": "Categorías de ajustes"
 }

@@ -51,14 +51,20 @@ function Find-ByName($root, [string] $name) {
 }
 
 function Select-Item($root, [string] $name) {
-    $item = Find-ByName $root $name
-    if (-not $item) { Write-Warning "No element named '$name'"; return }
-    # The name may be on the inner grid; walk up to the ListBoxItem.
+    # The name is on the item's inner grid; walk up to the ListBoxItem.
+    $cond = New-Object System.Windows.Automation.PropertyCondition($AE::NameProperty, $name)
     $walker = [System.Windows.Automation.TreeWalker]::ControlViewWalker
-    while ($item -and $item.Current.ControlType -ne [System.Windows.Automation.ControlType]::ListItem) {
-        $item = $walker.GetParent($item)
+    foreach ($el in $root.FindAll($TS::Descendants, $cond)) {
+        $item = $el
+        while ($item -and $item.Current.ControlType -ne [System.Windows.Automation.ControlType]::ListItem) {
+            $item = $walker.GetParent($item)
+        }
+        if ($item) {
+            $item.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
+            return
+        }
     }
-    $item.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
+    Write-Warning "No list item named '$name'"
 }
 
 function Invoke-Button($root, [string] $name) {

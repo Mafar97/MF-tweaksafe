@@ -102,5 +102,7 @@
   "update.checkFailed": "Hindi makapag-check ng update ngayon. Tingnan ang internet mo at subukan ulit.",
   "update.checkNow": "Mag-check ng update ngayon",
   "update.autoCheck": "Mag-check ng update pagbukas ng app",
-  "update.privacy": "Binabasa lang nito ang Releases page ng project sa GitHub. Walang ipinapadalang data tungkol sa PC mo. Sinusuri ang download gamit ang SHA-256 hash bago i-install."
+  "update.privacy": "Binabasa lang nito ang Releases page ng project sa GitHub. Walang ipinapadalang data tungkol sa PC mo. Sinusuri ang download gamit ang SHA-256 hash bago i-install.",
+  "nav.menu": "Menu",
+  "nav.categories": "Mga kategorya ng tweak"
 }
