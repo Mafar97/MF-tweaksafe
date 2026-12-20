@@ -1,0 +1,40 @@
+{
+  "id": "explorer.compact-mode",
+  "category": "explorer",
+  "risk": "safe",
+  "windows": {
+    "minBuild": 22000
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "UseCompactMode",
+      "type": "dword",
+      "value": 1,
+      "default": 0
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Modo compacto no Explorador",
+      "description": "Diminui o espaço entre os itens para caber mais arquivos na tela."
+    },
+    "en": {
+      "title": "Compact view in File Explorer",
+      "description": "Reduces the space between items so more files fit on screen."
+    },
+    "es": {
+      "title": "Vista compacta en el Explorador",
+      "description": "Reduce el espacio entre elementos para que quepan más archivos en pantalla."
+    },
+    "ja": {
+      "title": "エクスプローラーをコンパクト表示にする",
+      "description": "項目の間隔を詰めて、画面により多くのファイルを表示します。"
+    },
+    "tl": {
+      "title": "Compact view sa File Explorer",
+      "description": "Pinaliliit ang pagitan ng mga item para mas maraming file ang kasya sa screen."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "performance.background-apps",
+  "category": "performance",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\BackgroundAccessApplications",
+      "name": "GlobalUserDisabled",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Bloquear apps da Loja em segundo plano",
+      "description": "Apps da Microsoft Store param de rodar escondidos, economizando memória e bateria.",
+      "whyModerate": "Apps como Email, Phone Link e Teams podem atrasar notificações até você abri-los."
+    },
+    "en": {
+      "title": "Block Store apps in the background",
+      "description": "Microsoft Store apps stop running hidden, saving memory and battery.",
+      "whyModerate": "Apps such as Mail, Phone Link and Teams may delay notifications until you open them."
+    },
+    "es": {
+      "title": "Bloquear apps de la Tienda en segundo plano",
+      "description": "Las apps de Microsoft Store dejan de ejecutarse ocultas, ahorrando memoria y batería.",
+      "whyModerate": "Apps como Correo, Vínculo móvil y Teams pueden retrasar notificaciones hasta que las abras."
+    },
+    "ja": {
+      "title": "ストア アプリのバックグラウンド実行を止める",
+      "description": "Microsoft Store アプリが裏で動かなくなり、メモリとバッテリーを節約します。",
+      "whyModerate": "メール、スマートフォン連携、Teams などのアプリは、開くまで通知が遅れることがあります。"
+    },
+    "tl": {
+      "title": "I-block ang Store apps sa background",
+      "description": "Hindi na tatakbo nang nakatago ang mga app mula sa Microsoft Store, para makatipid ng memory at baterya.",
+      "whyModerate": "Puwedeng maantala ang notification ng mga app gaya ng Mail, Phone Link at Teams hanggang buksan mo sila."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "start.cloud-search",
+  "category": "start",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+      "name": "IsMSACloudSearchEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+      "name": "IsAADCloudSearchEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Pesquisar só no PC, não na nuvem",
+      "description": "A pesquisa do Windows deixa de buscar nas suas contas Microsoft, escolar ou corporativa.",
+      "whyModerate": "Arquivos do OneDrive, e-mails do Outlook e itens da conta corporativa deixam de aparecer na pesquisa."
+    },
+    "en": {
+      "title": "Search this PC only, not the cloud",
+      "description": "Windows search stops looking in your Microsoft, school or work accounts.",
+      "whyModerate": "OneDrive files, Outlook mail and work account items no longer show up in search."
+    },
+    "es": {
+      "title": "Buscar solo en el PC, no en la nube",
+      "description": "La búsqueda de Windows deja de buscar en tus cuentas Microsoft, educativa o profesional.",
+      "whyModerate": "Los archivos de OneDrive, correos de Outlook y elementos de la cuenta profesional dejan de aparecer en la búsqueda."
+    },
+    "ja": {
+      "title": "クラウドではなく PC だけを検索する",
+      "description": "Windows の検索が Microsoft アカウントや職場・学校アカウントを検索しなくなります。",
+      "whyModerate": "OneDrive のファイル、Outlook のメール、職場アカウントの項目が検索結果に表示されなくなります。"
+    },
+    "tl": {
+      "title": "Sa PC lang maghanap, hindi sa cloud",
+      "description": "Hindi na maghahanap ang Windows search sa iyong Microsoft, school o work account.",
+      "whyModerate": "Hindi na lalabas sa search ang mga file sa OneDrive, mail sa Outlook at mga item ng work account."
+    }
+  }
+}

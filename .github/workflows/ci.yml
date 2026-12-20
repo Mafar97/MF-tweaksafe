@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Test (tweak files, safety rules, apply/undo engine)
+        run: dotnet test tests/TweakSafe.Tests -c Release
+
+      - name: Check docs/TWEAKS.md is up to date
+        run: dotnet run --project tools/TweakDocs -c Release -- --check
+
+      - name: Publish (single .exe, x64)
+        run: >
+          dotnet publish src/TweakSafe.App -c Release -r win-x64 --self-contained
+          -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
+          -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MFTweakSafe-win-x64
+          path: publish/MFTweakSafe.exe
+
+      - name: Screenshots (no changes are applied)
+        shell: pwsh
+        run: |
+          ./tools/screenshots/capture.ps1 -Exe publish/MFTweakSafe.exe -Out screenshots/en -Language en
+          ./tools/screenshots/capture.ps1 -Exe publish/MFTweakSafe.exe -Out screenshots/pt-BR -Language pt-BR
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: screenshots

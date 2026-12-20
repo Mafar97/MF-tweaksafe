@@ -1,0 +1,38 @@
+{
+  "id": "ads.welcome-experience",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-310093Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem tela de boas-vindas após atualizações",
+      "description": "Pula a tela \"veja o que há de novo\" que aparece depois de grandes atualizações."
+    },
+    "en": {
+      "title": "No welcome screen after updates",
+      "description": "Skips the \"see what's new\" screen shown after big updates."
+    },
+    "es": {
+      "title": "Sin pantalla de bienvenida tras actualizar",
+      "description": "Omite la pantalla \"mira las novedades\" que aparece tras grandes actualizaciones."
+    },
+    "ja": {
+      "title": "更新後のようこそ画面を表示しない",
+      "description": "大型アップデート後の「新機能の紹介」画面をスキップします。"
+    },
+    "tl": {
+      "title": "Walang welcome screen pagkatapos ng update",
+      "description": "Nilalaktawan ang screen na \"tingnan ang bago\" pagkatapos ng malalaking update."
+    }
+  }
+}

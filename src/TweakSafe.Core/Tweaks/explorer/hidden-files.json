@@ -1,0 +1,42 @@
+{
+  "id": "explorer.hidden-files",
+  "category": "explorer",
+  "risk": "moderate",
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "Hidden",
+      "type": "dword",
+      "value": 1,
+      "default": 2
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Mostrar arquivos ocultos",
+      "description": "Exibe arquivos e pastas marcados como ocultos, como AppData. Arquivos protegidos do sistema continuam escondidos.",
+      "whyModerate": "Arquivos de configuração de programas ficam visíveis e podem ser apagados ou movidos por engano."
+    },
+    "en": {
+      "title": "Show hidden files",
+      "description": "Shows files and folders marked hidden, such as AppData. Protected system files stay hidden.",
+      "whyModerate": "Program settings files become visible and can be deleted or moved by mistake."
+    },
+    "es": {
+      "title": "Mostrar archivos ocultos",
+      "description": "Muestra archivos y carpetas ocultos, como AppData. Los archivos protegidos del sistema siguen ocultos.",
+      "whyModerate": "Los archivos de configuración de programas quedan visibles y se pueden borrar o mover por error."
+    },
+    "ja": {
+      "title": "隠しファイルを表示する",
+      "description": "AppData など、隠し属性のファイルとフォルダーを表示します。保護されたシステム ファイルは隠れたままです。",
+      "whyModerate": "プログラムの設定ファイルが見えるようになり、誤って削除や移動をしてしまうおそれがあります。"
+    },
+    "tl": {
+      "title": "Ipakita ang hidden files",
+      "description": "Ipinapakita ang mga file at folder na naka-hidden, gaya ng AppData. Nakatago pa rin ang protektadong system file.",
+      "whyModerate": "Makikita ang mga settings file ng programa at puwedeng mabura o mailipat nang hindi sinasadya."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "taskbar.meet-now",
+  "category": "taskbar",
+  "risk": "safe",
+  "recommended": true,
+  "windows": {
+    "maxBuild": 21999
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+      "name": "HideSCAMeetNow",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Esconder \"Reunir agora\"",
+      "description": "Remove o ícone do Skype \"Reunir agora\" da área de notificação do Windows 10."
+    },
+    "en": {
+      "title": "Hide \"Meet Now\"",
+      "description": "Removes the Skype \"Meet Now\" icon from the Windows 10 notification area."
+    },
+    "es": {
+      "title": "Ocultar \"Reunirse ahora\"",
+      "description": "Quita el icono de Skype \"Reunirse ahora\" del área de notificación de Windows 10."
+    },
+    "ja": {
+      "title": "「今すぐ会議」を隠す",
+      "description": "Windows 10 の通知領域から Skype の「今すぐ会議」アイコンを消します。"
+    },
+    "tl": {
+      "title": "Itago ang \"Meet Now\"",
+      "description": "Inaalis ang icon ng Skype na \"Meet Now\" sa notification area ng Windows 10."
+    }
+  }
+}

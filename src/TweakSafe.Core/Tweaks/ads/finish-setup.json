@@ -1,0 +1,38 @@
+{
+  "id": "ads.finish-setup",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
+      "name": "ScoobeSystemSettingEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem \"Vamos terminar de configurar\"",
+      "description": "Para a tela que insiste em oferecer OneDrive, Microsoft 365 e Game Pass depois de reiniciar."
+    },
+    "en": {
+      "title": "No \"Let's finish setting up\"",
+      "description": "Stops the screen that keeps offering OneDrive, Microsoft 365 and Game Pass after a restart."
+    },
+    "es": {
+      "title": "Sin \"Terminemos de configurar\"",
+      "description": "Detiene la pantalla que insiste en ofrecer OneDrive, Microsoft 365 y Game Pass tras reiniciar."
+    },
+    "ja": {
+      "title": "「セットアップを完了しましょう」を表示しない",
+      "description": "再起動後に OneDrive、Microsoft 365、Game Pass を勧めてくる画面を止めます。"
+    },
+    "tl": {
+      "title": "Walang \"Let's finish setting up\"",
+      "description": "Itinitigil ang screen na paulit-ulit na nag-aalok ng OneDrive, Microsoft 365 at Game Pass pagkatapos mag-restart."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "privacy.tailored-experiences",
+  "category": "privacy",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+      "name": "TailoredExperiencesWithDiagnosticDataEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar experiências personalizadas",
+      "description": "A Microsoft deixa de usar seus dados de diagnóstico para mostrar dicas, anúncios e recomendações sob medida."
+    },
+    "en": {
+      "title": "Turn off tailored experiences",
+      "description": "Microsoft stops using your diagnostic data to show tailored tips, ads and recommendations."
+    },
+    "es": {
+      "title": "Desactivar experiencias personalizadas",
+      "description": "Microsoft deja de usar tus datos de diagnóstico para mostrarte consejos, anuncios y recomendaciones a medida."
+    },
+    "ja": {
+      "title": "カスタマイズされたエクスペリエンスをオフにする",
+      "description": "Microsoft が診断データを使って、あなた向けのヒント、広告、おすすめを表示するのを止めます。"
+    },
+    "tl": {
+      "title": "I-off ang tailored experiences",
+      "description": "Hindi na gagamitin ng Microsoft ang iyong diagnostic data para magpakita ng tips, ads at rekomendasyong para sa iyo."
+    }
+  }
+}

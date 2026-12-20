@@ -1,0 +1,37 @@
+{
+  "id": "taskbar.search-icon-only",
+  "category": "taskbar",
+  "risk": "safe",
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+      "name": "SearchboxTaskbarMode",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Pesquisa só como ícone",
+      "description": "Troca a caixa de pesquisa larga da barra de tarefas por um ícone de lupa, liberando espaço."
+    },
+    "en": {
+      "title": "Search as icon only",
+      "description": "Replaces the wide taskbar search box with a magnifier icon, freeing space."
+    },
+    "es": {
+      "title": "Búsqueda solo como icono",
+      "description": "Cambia el cuadro de búsqueda ancho de la barra de tareas por un icono de lupa y libera espacio."
+    },
+    "ja": {
+      "title": "検索をアイコンだけにする",
+      "description": "タスクバーの幅の広い検索ボックスを虫めがねアイコンに変えて、スペースを空けます。"
+    },
+    "tl": {
+      "title": "Icon lang ang search",
+      "description": "Pinapalitan ng icon ng magnifier ang malapad na search box sa taskbar para lumuwag."
+    }
+  }
+}

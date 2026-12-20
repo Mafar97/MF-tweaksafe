@@ -1,0 +1,45 @@
+{
+  "id": "ads.lockscreen-tips",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "RotatingLockScreenOverlayEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-338387Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem dicas e curiosidades na tela de bloqueio",
+      "description": "Tira os textos de dicas, curiosidades e propaganda da tela de bloqueio."
+    },
+    "en": {
+      "title": "No tips and fun facts on lock screen",
+      "description": "Removes tips, fun facts and promotions from the lock screen."
+    },
+    "es": {
+      "title": "Sin consejos ni curiosidades en la pantalla de bloqueo",
+      "description": "Quita los consejos, datos curiosos y promociones de la pantalla de bloqueo."
+    },
+    "ja": {
+      "title": "ロック画面にヒントや豆知識を表示しない",
+      "description": "ロック画面からヒント、豆知識、宣伝を消します。"
+    },
+    "tl": {
+      "title": "Walang tips at fun facts sa lock screen",
+      "description": "Inaalis ang tips, fun facts at promosyon sa lock screen."
+    }
+  }
+}

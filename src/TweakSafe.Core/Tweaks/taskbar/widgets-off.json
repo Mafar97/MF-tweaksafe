@@ -1,0 +1,45 @@
+{
+  "id": "taskbar.widgets-off",
+  "category": "taskbar",
+  "risk": "moderate",
+  "windows": {
+    "minBuild": 22000
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Dsh",
+      "name": "AllowNewsAndInterests",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar Widgets",
+      "description": "Desliga o painel de Widgets (notícias, clima, MSN) e seu botão na barra de tarefas.",
+      "whyModerate": "O clima também some da barra de tarefas. Usa uma política oficial do Windows, por isso o painel pode mostrar \"gerenciado pela organização\"."
+    },
+    "en": {
+      "title": "Turn off Widgets",
+      "description": "Turns off the Widgets board (news, weather, MSN) and its taskbar button.",
+      "whyModerate": "The weather also disappears from the taskbar. It uses an official Windows policy, so the board may say \"managed by your organization\"."
+    },
+    "es": {
+      "title": "Desactivar Widgets",
+      "description": "Desactiva el panel de Widgets (noticias, clima, MSN) y su botón en la barra de tareas.",
+      "whyModerate": "El clima también desaparece de la barra de tareas. Usa una directiva oficial de Windows, así que puede decir \"administrado por tu organización\"."
+    },
+    "ja": {
+      "title": "ウィジェットをオフにする",
+      "description": "ウィジェット ボード (ニュース、天気、MSN) とタスクバーのボタンをオフにします。",
+      "whyModerate": "タスクバーの天気表示も消えます。Windows 公式のポリシーを使うため、「組織によって管理されています」と表示される場合があります。"
+    },
+    "tl": {
+      "title": "I-off ang Widgets",
+      "description": "Ino-off ang Widgets board (balita, panahon, MSN) at ang button nito sa taskbar.",
+      "whyModerate": "Mawawala rin ang panahon sa taskbar. Gumagamit ito ng opisyal na Windows policy, kaya puwedeng lumabas ang \"managed by your organization\"."
+    }
+  }
+}

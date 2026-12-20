@@ -1,0 +1,37 @@
+{
+  "id": "performance.minimize-animation",
+  "category": "performance",
+  "risk": "safe",
+  "restart": "signout",
+  "changes": [
+    {
+      "key": "HKCU\\Control Panel\\Desktop\\WindowMetrics",
+      "name": "MinAnimate",
+      "type": "string",
+      "value": "0",
+      "default": "1"
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem animação ao minimizar e maximizar",
+      "description": "Janelas minimizam e maximizam na hora, sem a animação."
+    },
+    "en": {
+      "title": "No minimize and maximize animation",
+      "description": "Windows minimize and maximize instantly, without the animation."
+    },
+    "es": {
+      "title": "Sin animación al minimizar y maximizar",
+      "description": "Las ventanas se minimizan y maximizan al instante, sin animación."
+    },
+    "ja": {
+      "title": "最小化と最大化のアニメーションをなくす",
+      "description": "ウィンドウがアニメーションなしで即座に最小化・最大化されます。"
+    },
+    "tl": {
+      "title": "Walang animation sa minimize at maximize",
+      "description": "Agad na nagmi-minimize at nagma-maximize ang window, walang animation."
+    }
+  }
+}

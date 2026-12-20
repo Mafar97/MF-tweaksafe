@@ -1,0 +1,40 @@
+{
+  "id": "taskbar.align-left",
+  "category": "taskbar",
+  "risk": "safe",
+  "windows": {
+    "minBuild": 22000
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "TaskbarAl",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Alinhar barra de tarefas à esquerda",
+      "description": "Coloca o botão Iniciar e os ícones no canto esquerdo, como no Windows 10."
+    },
+    "en": {
+      "title": "Align taskbar to the left",
+      "description": "Puts the Start button and icons in the left corner, like Windows 10."
+    },
+    "es": {
+      "title": "Alinear la barra de tareas a la izquierda",
+      "description": "Pone el botón Inicio y los iconos a la izquierda, como en Windows 10."
+    },
+    "ja": {
+      "title": "タスクバーを左揃えにする",
+      "description": "Windows 10 のように、スタート ボタンとアイコンを左端に配置します。"
+    },
+    "tl": {
+      "title": "I-align sa kaliwa ang taskbar",
+      "description": "Inilalagay ang Start button at mga icon sa kaliwang sulok, gaya ng Windows 10."
+    }
+  }
+}

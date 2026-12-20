@@ -1,0 +1,56 @@
+{
+  "id": "privacy.inking-typing",
+  "category": "privacy",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\InputPersonalization",
+      "name": "RestrictImplicitInkCollection",
+      "type": "dword",
+      "value": 1,
+      "default": 0
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\InputPersonalization",
+      "name": "RestrictImplicitTextCollection",
+      "type": "dword",
+      "value": 1,
+      "default": 0
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+      "name": "HarvestContacts",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Não coletar o que você digita e escreve",
+      "description": "O Windows para de usar sua digitação, escrita à mão e contatos para montar um dicionário pessoal.",
+      "whyModerate": "A previsão de texto e o reconhecimento de escrita à mão podem ficar menos precisos com o tempo."
+    },
+    "en": {
+      "title": "Don't collect typing and handwriting",
+      "description": "Windows stops using your typing, handwriting and contacts to build a personal dictionary.",
+      "whyModerate": "Text prediction and handwriting recognition may become less accurate over time."
+    },
+    "es": {
+      "title": "No recopilar lo que escribes",
+      "description": "Windows deja de usar tu escritura en teclado, a mano y tus contactos para crear un diccionario personal.",
+      "whyModerate": "La predicción de texto y el reconocimiento de escritura a mano pueden volverse menos precisos con el tiempo."
+    },
+    "ja": {
+      "title": "入力と手書きのデータを収集しない",
+      "description": "入力内容、手書き、連絡先を使った個人用辞書の作成を止めます。",
+      "whyModerate": "予測入力や手書き認識の精度が少しずつ下がる場合があります。"
+    },
+    "tl": {
+      "title": "Huwag kolektahin ang pagta-type at sulat-kamay",
+      "description": "Hindi na gagamitin ng Windows ang iyong pagta-type, sulat-kamay at contacts para gumawa ng personal na diksyunaryo.",
+      "whyModerate": "Puwedeng humina ang text prediction at pagkilala ng sulat-kamay sa paglipas ng panahon."
+    }
+  }
+}

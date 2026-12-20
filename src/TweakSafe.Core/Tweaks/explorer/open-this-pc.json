@@ -1,0 +1,37 @@
+{
+  "id": "explorer.open-this-pc",
+  "category": "explorer",
+  "risk": "safe",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "LaunchTo",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Abrir o Explorador em \"Este Computador\"",
+      "description": "O Explorador abre mostrando seus discos em vez da página Início."
+    },
+    "en": {
+      "title": "Open File Explorer to \"This PC\"",
+      "description": "File Explorer opens showing your drives instead of the Home page."
+    },
+    "es": {
+      "title": "Abrir el Explorador en \"Este equipo\"",
+      "description": "El Explorador se abre mostrando tus unidades en vez de la página Inicio."
+    },
+    "ja": {
+      "title": "エクスプローラーを「PC」で開く",
+      "description": "エクスプローラーを開くと、ホームではなくドライブ一覧が表示されます。"
+    },
+    "tl": {
+      "title": "Buksan ang File Explorer sa \"This PC\"",
+      "description": "Magbubukas ang File Explorer na ipinapakita ang mga drive mo sa halip na Home page."
+    }
+  }
+}

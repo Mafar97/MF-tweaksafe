@@ -1,0 +1,41 @@
+{
+  "id": "ads.account-notifications",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "windows": {
+    "minBuild": 22621
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "Start_AccountNotifications",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem avisos de conta no Iniciar",
+      "description": "Remove os lembretes de conta Microsoft e backup no menu do seu perfil no Iniciar."
+    },
+    "en": {
+      "title": "No account notifications in Start",
+      "description": "Removes Microsoft account and backup nags from your profile menu in Start."
+    },
+    "es": {
+      "title": "Sin avisos de cuenta en Inicio",
+      "description": "Quita los avisos de cuenta Microsoft y copia de seguridad del menú de perfil en Inicio."
+    },
+    "ja": {
+      "title": "スタートにアカウント通知を表示しない",
+      "description": "スタートのプロフィール メニューから、Microsoft アカウントやバックアップの催促を消します。"
+    },
+    "tl": {
+      "title": "Walang account notification sa Start",
+      "description": "Inaalis ang paalala tungkol sa Microsoft account at backup sa profile menu ng Start."
+    }
+  }
+}

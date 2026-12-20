@@ -1,0 +1,37 @@
+{
+  "id": "performance.transparency",
+  "category": "performance",
+  "risk": "safe",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize",
+      "name": "EnableTransparency",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar transparência",
+      "description": "Deixa barra de tarefas e janelas opacas. Alivia PCs com placa de vídeo fraca."
+    },
+    "en": {
+      "title": "Turn off transparency",
+      "description": "Makes the taskbar and windows opaque. Helps PCs with weak graphics."
+    },
+    "es": {
+      "title": "Desactivar la transparencia",
+      "description": "Vuelve opacas la barra de tareas y las ventanas. Ayuda en PC con gráficos débiles."
+    },
+    "ja": {
+      "title": "透明効果をオフにする",
+      "description": "タスクバーとウィンドウを不透明にします。グラフィック性能が低い PC の負荷を減らします。"
+    },
+    "tl": {
+      "title": "I-off ang transparency",
+      "description": "Ginagawang solid ang taskbar at mga window. Nakakatulong sa PC na mahina ang graphics."
+    }
+  }
+}

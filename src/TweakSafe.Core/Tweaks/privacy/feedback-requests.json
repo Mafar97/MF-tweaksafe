@@ -1,0 +1,38 @@
+{
+  "id": "privacy.feedback-requests",
+  "category": "privacy",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Siuf\\Rules",
+      "name": "NumberOfSIUFInPeriod",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Parar pedidos de comentários",
+      "description": "O Windows para de abrir pesquisas perguntando o que você acha dele. O Hub de Comentários continua funcionando."
+    },
+    "en": {
+      "title": "Stop feedback requests",
+      "description": "Windows stops popping up surveys asking what you think. Feedback Hub still works."
+    },
+    "es": {
+      "title": "Dejar de pedir comentarios",
+      "description": "Windows deja de mostrar encuestas preguntando tu opinión. El Centro de opiniones sigue funcionando."
+    },
+    "ja": {
+      "title": "フィードバックの要求を止める",
+      "description": "Windows が感想を尋ねるアンケートを表示しなくなります。フィードバック Hub は引き続き使えます。"
+    },
+    "tl": {
+      "title": "Itigil ang mga hiling ng feedback",
+      "description": "Hindi na magpapakita ang Windows ng survey na nagtatanong ng opinyon mo. Gumagana pa rin ang Feedback Hub."
+    }
+  }
+}

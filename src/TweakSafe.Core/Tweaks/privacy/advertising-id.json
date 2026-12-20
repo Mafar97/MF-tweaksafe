@@ -1,0 +1,38 @@
+{
+  "id": "privacy.advertising-id",
+  "category": "privacy",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+      "name": "Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar ID de publicidade",
+      "description": "Impede que apps usem um identificador seu para mostrar anúncios personalizados. Os anúncios continuam, mas sem perfil."
+    },
+    "en": {
+      "title": "Turn off advertising ID",
+      "description": "Stops apps from using an ID tied to you to show personalized ads. Ads may still appear, just not profiled."
+    },
+    "es": {
+      "title": "Desactivar el ID de publicidad",
+      "description": "Evita que las apps usen un identificador tuyo para mostrar anuncios personalizados. Puede haber anuncios, pero sin perfil."
+    },
+    "ja": {
+      "title": "広告 ID をオフにする",
+      "description": "アプリがあなたに紐づく ID を使ってパーソナライズ広告を表示するのを止めます。広告自体は表示されることがありますが、プロファイルは使われません。"
+    },
+    "tl": {
+      "title": "I-off ang advertising ID",
+      "description": "Pinipigilan ang mga app na gumamit ng ID na nakatali sa iyo para sa personalized na ads. Puwedeng may ads pa rin, pero hindi naka-profile."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "gaming.mouse-acceleration",
+  "category": "gaming",
+  "risk": "moderate",
+  "restart": "signout",
+  "changes": [
+    {
+      "key": "HKCU\\Control Panel\\Mouse",
+      "name": "MouseSpeed",
+      "type": "string",
+      "value": "0",
+      "default": "1"
+    },
+    {
+      "key": "HKCU\\Control Panel\\Mouse",
+      "name": "MouseThreshold1",
+      "type": "string",
+      "value": "0",
+      "default": "6"
+    },
+    {
+      "key": "HKCU\\Control Panel\\Mouse",
+      "name": "MouseThreshold2",
+      "type": "string",
+      "value": "0",
+      "default": "10"
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar aceleração do mouse",
+      "description": "Desliga \"Aumentar precisão do ponteiro\": o cursor anda sempre a mesma distância para o mesmo movimento. Preferido em jogos de tiro.",
+      "whyModerate": "O mouse vai parecer diferente nos primeiros dias, e pode ser preciso aumentar a sensibilidade."
+    },
+    "en": {
+      "title": "Turn off mouse acceleration",
+      "description": "Turns off \"Enhance pointer precision\": the cursor always moves the same distance for the same motion. Preferred for shooters.",
+      "whyModerate": "The mouse will feel different for a few days, and you may need to raise its sensitivity."
+    },
+    "es": {
+      "title": "Desactivar la aceleración del ratón",
+      "description": "Desactiva \"Mejorar la precisión del puntero\": el cursor siempre recorre la misma distancia por el mismo movimiento. Preferido en shooters.",
+      "whyModerate": "El ratón se sentirá distinto los primeros días, y quizá debas subir la sensibilidad."
+    },
+    "ja": {
+      "title": "マウスの加速をオフにする",
+      "description": "「ポインターの精度を高める」をオフにし、同じ動きで常に同じ距離だけカーソルが動くようにします。FPS ゲームで好まれます。",
+      "whyModerate": "最初の数日はマウスの感覚が変わり、感度を上げる必要があるかもしれません。"
+    },
+    "tl": {
+      "title": "I-off ang mouse acceleration",
+      "description": "Ino-off ang \"Enhance pointer precision\": pareho palagi ang layo ng galaw ng cursor sa parehong galaw ng kamay. Mas gusto sa shooter games.",
+      "whyModerate": "Iba ang pakiramdam ng mouse sa unang mga araw, at baka kailangan mong taasan ang sensitivity."
+    }
+  }
+}

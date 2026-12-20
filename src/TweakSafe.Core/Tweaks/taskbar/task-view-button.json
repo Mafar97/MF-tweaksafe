@@ -1,0 +1,38 @@
+{
+  "id": "taskbar.task-view-button",
+  "category": "taskbar",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "ShowTaskViewButton",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Esconder botão Visão de Tarefas",
+      "description": "Tira o botão da barra de tarefas. Win+Tab continua funcionando."
+    },
+    "en": {
+      "title": "Hide Task View button",
+      "description": "Removes the button from the taskbar. Win+Tab still works."
+    },
+    "es": {
+      "title": "Ocultar el botón Vista de tareas",
+      "description": "Quita el botón de la barra de tareas. Win+Tab sigue funcionando."
+    },
+    "ja": {
+      "title": "タスク ビュー ボタンを隠す",
+      "description": "タスクバーからボタンを消します。Win+Tab は引き続き使えます。"
+    },
+    "tl": {
+      "title": "Itago ang Task View button",
+      "description": "Inaalis ang button sa taskbar. Gumagana pa rin ang Win+Tab."
+    }
+  }
+}

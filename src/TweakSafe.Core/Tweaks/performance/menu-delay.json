@@ -1,0 +1,38 @@
+{
+  "id": "performance.menu-delay",
+  "category": "performance",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "signout",
+  "changes": [
+    {
+      "key": "HKCU\\Control Panel\\Desktop",
+      "name": "MenuShowDelay",
+      "type": "string",
+      "value": "100",
+      "default": "400"
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Menus abrem mais rápido",
+      "description": "Reduz a espera para abrir submenus de 400 ms para 100 ms."
+    },
+    "en": {
+      "title": "Faster menus",
+      "description": "Cuts the delay before submenus open from 400 ms to 100 ms."
+    },
+    "es": {
+      "title": "Menús más rápidos",
+      "description": "Reduce la espera para abrir submenús de 400 ms a 100 ms."
+    },
+    "ja": {
+      "title": "メニューを速く開く",
+      "description": "サブメニューが開くまでの待ち時間を 400 ms から 100 ms に短縮します。"
+    },
+    "tl": {
+      "title": "Mas mabilis na menu",
+      "description": "Pinaiikli ang hintay bago bumukas ang submenu mula 400 ms hanggang 100 ms."
+    }
+  }
+}

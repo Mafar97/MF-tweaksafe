@@ -1,0 +1,49 @@
+{
+  "id": "start.web-search",
+  "category": "start",
+  "risk": "moderate",
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+      "name": "DisableSearchBoxSuggestions",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Search",
+      "name": "BingSearchEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem resultados do Bing na pesquisa do Iniciar",
+      "description": "A pesquisa do Iniciar mostra só apps, arquivos e configurações do seu PC, sem enviar o que você digita ao Bing.",
+      "whyModerate": "As pesquisas recentes também deixam de aparecer na caixa de busca do Explorador de Arquivos."
+    },
+    "en": {
+      "title": "No Bing results in Start search",
+      "description": "Start search shows only apps, files and settings on your PC, without sending what you type to Bing.",
+      "whyModerate": "Recent searches also stop appearing in File Explorer's search box."
+    },
+    "es": {
+      "title": "Sin resultados de Bing en la búsqueda de Inicio",
+      "description": "La búsqueda de Inicio muestra solo apps, archivos y opciones de tu PC, sin enviar lo que escribes a Bing.",
+      "whyModerate": "Las búsquedas recientes también dejan de aparecer en el cuadro de búsqueda del Explorador de archivos."
+    },
+    "ja": {
+      "title": "スタートの検索に Bing の結果を表示しない",
+      "description": "スタートの検索は PC 上のアプリ、ファイル、設定だけを表示し、入力内容を Bing に送信しません。",
+      "whyModerate": "エクスプローラーの検索ボックスにも最近の検索が表示されなくなります。"
+    },
+    "tl": {
+      "title": "Walang resulta ng Bing sa Start search",
+      "description": "Mga app, file at setting lang sa PC mo ang ipapakita ng Start search, at hindi ipapadala sa Bing ang tina-type mo.",
+      "whyModerate": "Hindi na rin lalabas ang mga recent search sa search box ng File Explorer."
+    }
+  }
+}

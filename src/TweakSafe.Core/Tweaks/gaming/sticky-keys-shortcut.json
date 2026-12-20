@@ -1,0 +1,42 @@
+{
+  "id": "gaming.sticky-keys-shortcut",
+  "category": "gaming",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Control Panel\\Accessibility\\StickyKeys",
+      "name": "Flags",
+      "type": "string",
+      "value": "506",
+      "default": "510"
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem aviso de Teclas de Aderência no jogo",
+      "description": "Apertar Shift 5 vezes não abre mais a janela das Teclas de Aderência no meio do jogo.",
+      "whyModerate": "Quem usa as Teclas de Aderência precisa ligá-las em Configurações > Acessibilidade, porque o atalho deixa de funcionar."
+    },
+    "en": {
+      "title": "No Sticky Keys popup in games",
+      "description": "Pressing Shift 5 times no longer opens the Sticky Keys prompt mid-game.",
+      "whyModerate": "If you use Sticky Keys, turn them on in Settings > Accessibility, because the shortcut stops working."
+    },
+    "es": {
+      "title": "Sin aviso de Teclas especiales en juegos",
+      "description": "Pulsar Shift 5 veces ya no abre la ventana de Teclas especiales en mitad del juego.",
+      "whyModerate": "Si usas Teclas especiales, actívalas en Configuración > Accesibilidad, porque el atajo deja de funcionar."
+    },
+    "ja": {
+      "title": "ゲーム中に固定キーのポップアップを出さない",
+      "description": "Shift を 5 回押しても、ゲーム中に固定キーの確認画面が開かなくなります。",
+      "whyModerate": "固定キーを使う場合は、ショートカットが使えなくなるため、設定 > アクセシビリティでオンにしてください。"
+    },
+    "tl": {
+      "title": "Walang Sticky Keys popup sa laro",
+      "description": "Hindi na bubukas ang Sticky Keys prompt kapag pinindot ang Shift nang 5 beses habang naglalaro.",
+      "whyModerate": "Kung gumagamit ka ng Sticky Keys, i-on ito sa Settings > Accessibility, dahil hindi na gagana ang shortcut."
+    }
+  }
+}

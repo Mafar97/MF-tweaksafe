@@ -1,0 +1,38 @@
+{
+  "id": "performance.startup-delay",
+  "category": "performance",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "signout",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Serialize",
+      "name": "StartupDelayInMSec",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem atraso para apps de inicialização",
+      "description": "Remove a pausa que o Windows faz antes de abrir os apps de inicialização depois do login."
+    },
+    "en": {
+      "title": "No delay for startup apps",
+      "description": "Removes the pause Windows adds before launching startup apps after sign-in."
+    },
+    "es": {
+      "title": "Sin retraso para apps de inicio",
+      "description": "Quita la pausa que Windows hace antes de abrir las apps de inicio tras iniciar sesión."
+    },
+    "ja": {
+      "title": "スタートアップ アプリの遅延をなくす",
+      "description": "サインイン後、スタートアップ アプリを起動する前の待ち時間をなくします。"
+    },
+    "tl": {
+      "title": "Walang delay sa startup apps",
+      "description": "Inaalis ang paghinto ng Windows bago buksan ang startup apps pagkatapos mag-sign in."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "gaming.game-mode",
+  "category": "gaming",
+  "risk": "safe",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\GameBar",
+      "name": "AutoGameModeEnabled",
+      "type": "dword",
+      "value": 1,
+      "default": 0
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Garantir Modo de Jogo ligado",
+      "description": "Liga o Modo de Jogo, que dá prioridade ao jogo e segura atualizações durante a partida."
+    },
+    "en": {
+      "title": "Make sure Game Mode is on",
+      "description": "Turns on Game Mode, which prioritizes your game and holds back updates while you play."
+    },
+    "es": {
+      "title": "Asegurar el Modo de juego activado",
+      "description": "Activa el Modo de juego, que prioriza tu juego y retiene actualizaciones mientras juegas."
+    },
+    "ja": {
+      "title": "ゲーム モードをオンにする",
+      "description": "ゲーム モードをオンにして、プレイ中はゲームを優先し、更新を後回しにします。"
+    },
+    "tl": {
+      "title": "Siguraduhing naka-on ang Game Mode",
+      "description": "Ino-on ang Game Mode, na inuuna ang laro at ipinagpapaliban ang update habang naglalaro."
+    }
+  }
+}

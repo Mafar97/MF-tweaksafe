@@ -1,0 +1,37 @@
+{
+  "id": "performance.hover-time",
+  "category": "performance",
+  "risk": "safe",
+  "restart": "signout",
+  "changes": [
+    {
+      "key": "HKCU\\Control Panel\\Mouse",
+      "name": "MouseHoverTime",
+      "type": "string",
+      "value": "100",
+      "default": "400"
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Prévias ao passar o mouse mais rápidas",
+      "description": "Dicas e prévias da barra de tarefas aparecem em 100 ms em vez de 400 ms."
+    },
+    "en": {
+      "title": "Faster hover previews",
+      "description": "Tooltips and taskbar previews appear after 100 ms instead of 400 ms."
+    },
+    "es": {
+      "title": "Vistas previas más rápidas al pasar el ratón",
+      "description": "Las sugerencias y vistas previas de la barra de tareas aparecen en 100 ms en vez de 400 ms."
+    },
+    "ja": {
+      "title": "ホバー時のプレビューを速くする",
+      "description": "ツールチップやタスクバーのプレビューが 400 ms ではなく 100 ms で表示されます。"
+    },
+    "tl": {
+      "title": "Mas mabilis na hover preview",
+      "description": "Lalabas ang tooltip at taskbar preview pagkalipas ng 100 ms sa halip na 400 ms."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "start.search-highlights",
+  "category": "start",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\SearchSettings",
+      "name": "IsDynamicSearchBoxEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem destaques na pesquisa",
+      "description": "Remove as ilustrações e notícias do dia que aparecem na caixa de pesquisa."
+    },
+    "en": {
+      "title": "No search highlights",
+      "description": "Removes the daily illustrations and news shown in the search box."
+    },
+    "es": {
+      "title": "Sin destacados de búsqueda",
+      "description": "Quita las ilustraciones y noticias del día que aparecen en el cuadro de búsqueda."
+    },
+    "ja": {
+      "title": "検索のハイライトを表示しない",
+      "description": "検索ボックスに表示される日替わりのイラストやニュースを消します。"
+    },
+    "tl": {
+      "title": "Walang search highlights",
+      "description": "Inaalis ang pang-araw-araw na larawan at balita sa search box."
+    }
+  }
+}

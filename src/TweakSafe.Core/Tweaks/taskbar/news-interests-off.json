@@ -1,0 +1,45 @@
+{
+  "id": "taskbar.news-interests-off",
+  "category": "taskbar",
+  "risk": "moderate",
+  "windows": {
+    "maxBuild": 21999
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Feeds",
+      "name": "EnableFeeds",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar Notícias e Interesses",
+      "description": "Remove o painel de notícias e clima da barra de tarefas do Windows 10.",
+      "whyModerate": "O clima também some da barra de tarefas. Usa uma política oficial, por isso pode aparecer \"gerenciado pela organização\"."
+    },
+    "en": {
+      "title": "Turn off News and Interests",
+      "description": "Removes the news and weather panel from the Windows 10 taskbar.",
+      "whyModerate": "The weather also disappears from the taskbar. It uses an official policy, so you may see \"managed by your organization\"."
+    },
+    "es": {
+      "title": "Desactivar Noticias e intereses",
+      "description": "Quita el panel de noticias y clima de la barra de tareas de Windows 10.",
+      "whyModerate": "El clima también desaparece de la barra de tareas. Usa una directiva oficial, así que puede aparecer \"administrado por tu organización\"."
+    },
+    "ja": {
+      "title": "ニュースと関心事項をオフにする",
+      "description": "Windows 10 のタスクバーからニュースと天気のパネルを消します。",
+      "whyModerate": "タスクバーの天気表示も消えます。公式のポリシーを使うため、「組織によって管理されています」と表示される場合があります。"
+    },
+    "tl": {
+      "title": "I-off ang News and Interests",
+      "description": "Inaalis ang panel ng balita at panahon sa taskbar ng Windows 10.",
+      "whyModerate": "Mawawala rin ang panahon sa taskbar. Gumagamit ito ng opisyal na policy, kaya puwedeng lumabas ang \"managed by your organization\"."
+    }
+  }
+}

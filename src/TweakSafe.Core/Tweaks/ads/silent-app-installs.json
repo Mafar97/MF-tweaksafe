@@ -1,0 +1,52 @@
+{
+  "id": "ads.silent-app-installs",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SilentInstalledAppsEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "PreInstalledAppsEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "OemPreInstalledAppsEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Impedir instalação automática de apps sugeridos",
+      "description": "O Windows para de instalar sozinho jogos e apps patrocinados. Não remove nada que já está instalado."
+    },
+    "en": {
+      "title": "Stop automatic install of suggested apps",
+      "description": "Windows stops installing sponsored games and apps on its own. Nothing already installed is removed."
+    },
+    "es": {
+      "title": "Impedir la instalación automática de apps sugeridas",
+      "description": "Windows deja de instalar por su cuenta juegos y apps patrocinadas. No quita nada ya instalado."
+    },
+    "ja": {
+      "title": "おすすめアプリの自動インストールを止める",
+      "description": "スポンサーのゲームやアプリを Windows が勝手にインストールしなくなります。インストール済みのものは削除しません。"
+    },
+    "tl": {
+      "title": "Itigil ang awtomatikong pag-install ng suggested apps",
+      "description": "Hindi na kusang mag-i-install ang Windows ng sponsored na laro at app. Walang aalisin sa mga naka-install na."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "explorer.quick-access-recent",
+  "category": "explorer",
+  "risk": "moderate",
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+      "name": "ShowRecent",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+      "name": "ShowFrequent",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Não mostrar arquivos e pastas recentes",
+      "description": "O Explorador para de listar o que você abriu recentemente, útil em PC compartilhado.",
+      "whyModerate": "Você perde os atalhos para arquivos recentes e pastas frequentes na página Início do Explorador."
+    },
+    "en": {
+      "title": "Don't show recent files and folders",
+      "description": "File Explorer stops listing what you opened recently, handy on a shared PC.",
+      "whyModerate": "You lose the shortcuts to recent files and frequent folders on File Explorer's Home page."
+    },
+    "es": {
+      "title": "No mostrar archivos y carpetas recientes",
+      "description": "El Explorador deja de listar lo que abriste hace poco, útil en un PC compartido.",
+      "whyModerate": "Pierdes los accesos a archivos recientes y carpetas frecuentes en la página Inicio del Explorador."
+    },
+    "ja": {
+      "title": "最近使ったファイルとフォルダーを表示しない",
+      "description": "最近開いたものをエクスプローラーに表示しなくなります。共有 PC で便利です。",
+      "whyModerate": "エクスプローラーのホームから、最近使ったファイルやよく使うフォルダーへのショートカットがなくなります。"
+    },
+    "tl": {
+      "title": "Huwag ipakita ang recent files at folders",
+      "description": "Hindi na ililista ng File Explorer ang mga binuksan mo kamakailan, bagay sa shared PC.",
+      "whyModerate": "Mawawala ang shortcut sa recent files at frequent folders sa Home page ng File Explorer."
+    }
+  }
+}

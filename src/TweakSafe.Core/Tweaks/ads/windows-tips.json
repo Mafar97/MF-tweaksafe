@@ -1,0 +1,45 @@
+{
+  "id": "ads.windows-tips",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-338389Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SoftLandingEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem dicas e sugestões do Windows",
+      "description": "Para as notificações de \"dicas e sugestões\" enquanto você usa o PC."
+    },
+    "en": {
+      "title": "No Windows tips and suggestions",
+      "description": "Stops \"tips and suggestions\" notifications while you use your PC."
+    },
+    "es": {
+      "title": "Sin consejos ni sugerencias de Windows",
+      "description": "Detiene las notificaciones de \"consejos y sugerencias\" mientras usas el PC."
+    },
+    "ja": {
+      "title": "Windows のヒントと提案を表示しない",
+      "description": "PC の使用中に表示される「ヒントと提案」の通知を止めます。"
+    },
+    "tl": {
+      "title": "Walang tips at mungkahi ng Windows",
+      "description": "Itinitigil ang mga notification na \"tips and suggestions\" habang ginagamit mo ang PC."
+    }
+  }
+}

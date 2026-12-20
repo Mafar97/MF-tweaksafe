@@ -1,0 +1,41 @@
+{
+  "id": "privacy.recall-snapshots",
+  "category": "privacy",
+  "risk": "safe",
+  "recommended": true,
+  "windows": {
+    "minBuild": 26100
+  },
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Policies\\Microsoft\\Windows\\WindowsAI",
+      "name": "DisableAIDataAnalysis",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Bloquear capturas do Recall",
+      "description": "Impede que o Recall salve capturas da sua tela. Só faz efeito em PCs Copilot+; nos outros não muda nada."
+    },
+    "en": {
+      "title": "Block Recall snapshots",
+      "description": "Prevents Recall from saving snapshots of your screen. Only matters on Copilot+ PCs; elsewhere it changes nothing."
+    },
+    "es": {
+      "title": "Bloquear las capturas de Recall",
+      "description": "Impide que Recall guarde capturas de tu pantalla. Solo afecta a los PC Copilot+; en los demás no cambia nada."
+    },
+    "ja": {
+      "title": "Recall のスナップショットをブロック",
+      "description": "Recall が画面のスナップショットを保存しないようにします。Copilot+ PC でのみ効果があり、それ以外では何も変わりません。"
+    },
+    "tl": {
+      "title": "I-block ang mga snapshot ng Recall",
+      "description": "Pinipigilan ang Recall na mag-save ng snapshot ng screen mo. May epekto lang sa Copilot+ PC; sa iba, walang nagbabago."
+    }
+  }
+}

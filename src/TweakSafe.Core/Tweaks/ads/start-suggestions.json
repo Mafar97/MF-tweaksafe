@@ -1,0 +1,45 @@
+{
+  "id": "ads.start-suggestions",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-338388Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SystemPaneSuggestionsEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem apps sugeridos no Iniciar",
+      "description": "Remove os anúncios de apps que a Microsoft coloca no menu Iniciar."
+    },
+    "en": {
+      "title": "No suggested apps in Start",
+      "description": "Removes the app ads Microsoft places in the Start menu."
+    },
+    "es": {
+      "title": "Sin apps sugeridas en Inicio",
+      "description": "Quita los anuncios de apps que Microsoft pone en el menú Inicio."
+    },
+    "ja": {
+      "title": "スタートにおすすめアプリを表示しない",
+      "description": "Microsoft がスタート メニューに表示するアプリの広告を消します。"
+    },
+    "tl": {
+      "title": "Walang suggested apps sa Start",
+      "description": "Inaalis ang ads ng app na inilalagay ng Microsoft sa Start menu."
+    }
+  }
+}

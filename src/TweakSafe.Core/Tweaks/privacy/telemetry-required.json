@@ -1,0 +1,42 @@
+{
+  "id": "privacy.telemetry-required",
+  "category": "privacy",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+      "name": "AllowTelemetry",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Reduzir diagnósticos ao mínimo",
+      "description": "Limita os dados de diagnóstico enviados à Microsoft ao nível Obrigatório, o menor que o Windows permite.",
+      "whyModerate": "O Programa Windows Insider para de funcionar, e as Configurações mostram \"Algumas configurações são gerenciadas pela sua organização\"."
+    },
+    "en": {
+      "title": "Reduce diagnostic data to minimum",
+      "description": "Limits the diagnostic data sent to Microsoft to Required, the lowest level Windows allows.",
+      "whyModerate": "The Windows Insider Program stops working, and Settings shows \"Some settings are managed by your organization\"."
+    },
+    "es": {
+      "title": "Reducir los datos de diagnóstico al mínimo",
+      "description": "Limita los datos de diagnóstico enviados a Microsoft al nivel Obligatorio, el más bajo que permite Windows.",
+      "whyModerate": "El programa Windows Insider deja de funcionar, y Configuración muestra \"Tu organización administra algunas de estas opciones\"."
+    },
+    "ja": {
+      "title": "診断データを最小限にする",
+      "description": "Microsoft に送信される診断データを、Windows で選べる最小の「必須」レベルに制限します。",
+      "whyModerate": "Windows Insider Program が使えなくなり、設定に「一部の設定は組織によって管理されています」と表示されます。"
+    },
+    "tl": {
+      "title": "Bawasan ang diagnostic data sa pinakamababa",
+      "description": "Nililimitahan ang diagnostic data na ipinapadala sa Microsoft sa antas na Required, ang pinakamababang pinapayagan ng Windows.",
+      "whyModerate": "Hindi na gagana ang Windows Insider Program, at magpapakita ang Settings ng \"Some settings are managed by your organization\"."
+    }
+  }
+}

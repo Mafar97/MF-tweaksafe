@@ -1,0 +1,41 @@
+{
+  "id": "taskbar.copilot-button",
+  "category": "taskbar",
+  "risk": "safe",
+  "recommended": true,
+  "windows": {
+    "minBuild": 22621
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "ShowCopilotButton",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Esconder botão do Copilot",
+      "description": "Tira o botão do Copilot da barra de tarefas, nas versões do Windows que têm esse botão."
+    },
+    "en": {
+      "title": "Hide Copilot button",
+      "description": "Removes the Copilot button from the taskbar, on Windows versions that have it."
+    },
+    "es": {
+      "title": "Ocultar el botón de Copilot",
+      "description": "Quita el botón de Copilot de la barra de tareas, en las versiones de Windows que lo tienen."
+    },
+    "ja": {
+      "title": "Copilot ボタンを隠す",
+      "description": "ボタンがある Windows バージョンで、タスクバーから Copilot ボタンを消します。"
+    },
+    "tl": {
+      "title": "Itago ang Copilot button",
+      "description": "Inaalis ang Copilot button sa taskbar, sa mga bersyon ng Windows na mayroon nito."
+    }
+  }
+}

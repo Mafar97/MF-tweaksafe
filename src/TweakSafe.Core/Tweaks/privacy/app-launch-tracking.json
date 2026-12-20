@@ -1,0 +1,42 @@
+{
+  "id": "privacy.app-launch-tracking",
+  "category": "privacy",
+  "risk": "moderate",
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "Start_TrackProgs",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Não rastrear apps que você abre",
+      "description": "O Windows para de registrar quais apps você abre para montar sugestões.",
+      "whyModerate": "A lista \"Mais usados\" do menu Iniciar fica vazia."
+    },
+    "en": {
+      "title": "Don't track app launches",
+      "description": "Windows stops recording which apps you open to build suggestions.",
+      "whyModerate": "The \"Most used\" list in Start stays empty."
+    },
+    "es": {
+      "title": "No registrar las apps que abres",
+      "description": "Windows deja de registrar qué apps abres para crear sugerencias.",
+      "whyModerate": "La lista \"Más usadas\" del menú Inicio queda vacía."
+    },
+    "ja": {
+      "title": "アプリの起動を追跡しない",
+      "description": "おすすめを作るために、どのアプリを開いたかを記録するのを止めます。",
+      "whyModerate": "スタートの「よく使うアプリ」が表示されなくなります。"
+    },
+    "tl": {
+      "title": "Huwag i-track ang pagbukas ng app",
+      "description": "Hindi na ire-record ng Windows kung aling mga app ang binubuksan mo para gumawa ng mungkahi.",
+      "whyModerate": "Mawawalan ng laman ang listahang \"Most used\" sa Start."
+    }
+  }
+}

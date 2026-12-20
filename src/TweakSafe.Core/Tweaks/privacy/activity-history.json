@@ -1,0 +1,45 @@
+{
+  "id": "privacy.activity-history",
+  "category": "privacy",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "name": "PublishUserActivities",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    },
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "name": "UploadUserActivities",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar histórico de atividades",
+      "description": "O Windows para de registrar e enviar à Microsoft os apps, sites e arquivos que você abre."
+    },
+    "en": {
+      "title": "Turn off activity history",
+      "description": "Windows stops recording and uploading the apps, sites and files you open."
+    },
+    "es": {
+      "title": "Desactivar el historial de actividad",
+      "description": "Windows deja de registrar y enviar a Microsoft las apps, sitios y archivos que abres."
+    },
+    "ja": {
+      "title": "アクティビティの履歴をオフにする",
+      "description": "開いたアプリ、サイト、ファイルの記録と Microsoft への送信を止めます。"
+    },
+    "tl": {
+      "title": "I-off ang activity history",
+      "description": "Hindi na ire-record at ia-upload ng Windows ang mga app, site at file na binubuksan mo."
+    }
+  }
+}

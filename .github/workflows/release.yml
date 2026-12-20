@@ -1,0 +1,45 @@
+name: Release
+
+# Push a tag like v0.1.0 to build the .exe files and publish a GitHub Release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Test
+        run: dotnet test tests/TweakSafe.Tests -c Release
+
+      - name: Publish x64 and ARM64
+        shell: pwsh
+        run: |
+          $version = "${{ github.ref_name }}".TrimStart("v")
+          foreach ($rid in "win-x64", "win-arm64") {
+            dotnet publish src/TweakSafe.App -c Release -r $rid --self-contained `
+              -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
+              -p:EnableCompressionInSingleFile=true -p:DebugType=none -p:Version=$version -o "out/$rid"
+            Copy-Item "out/$rid/MFTweakSafe.exe" "MFTweakSafe-$version-$rid.exe"
+          }
+          Get-FileHash MFTweakSafe-*.exe -Algorithm SHA256 |
+            ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } |
+            Set-Content -Encoding ascii SHA256SUMS.txt
+          Get-Content SHA256SUMS.txt
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: >
+          gh release create "${{ github.ref_name }}" MFTweakSafe-*.exe SHA256SUMS.txt
+          --title "MF TweakSafe ${{ github.ref_name }}" --generate-notes

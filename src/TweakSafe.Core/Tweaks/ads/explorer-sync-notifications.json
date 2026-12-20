@@ -1,0 +1,38 @@
+{
+  "id": "ads.explorer-sync-notifications",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "ShowSyncProviderNotifications",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem propaganda no Explorador de Arquivos",
+      "description": "Remove os avisos do OneDrive e do Microsoft 365 que aparecem no topo do Explorador."
+    },
+    "en": {
+      "title": "No ads in File Explorer",
+      "description": "Removes OneDrive and Microsoft 365 banners at the top of File Explorer."
+    },
+    "es": {
+      "title": "Sin publicidad en el Explorador de archivos",
+      "description": "Quita los avisos de OneDrive y Microsoft 365 en la parte superior del Explorador."
+    },
+    "ja": {
+      "title": "エクスプローラーに広告を表示しない",
+      "description": "エクスプローラー上部の OneDrive や Microsoft 365 のバナーを消します。"
+    },
+    "tl": {
+      "title": "Walang ads sa File Explorer",
+      "description": "Inaalis ang mga banner ng OneDrive at Microsoft 365 sa itaas ng File Explorer."
+    }
+  }
+}

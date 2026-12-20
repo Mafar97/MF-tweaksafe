@@ -1,0 +1,41 @@
+{
+  "id": "start.recommendations-tips",
+  "category": "start",
+  "risk": "safe",
+  "recommended": true,
+  "windows": {
+    "minBuild": 22621
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+      "name": "Start_IrisRecommendations",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem dicas e apps novos em Recomendados",
+      "description": "Tira dicas, atalhos e apps em destaque da seção Recomendados do Iniciar. Seus arquivos recentes continuam."
+    },
+    "en": {
+      "title": "No tips and new apps in Recommended",
+      "description": "Removes tips, shortcuts and featured apps from Start's Recommended section. Your recent files stay."
+    },
+    "es": {
+      "title": "Sin consejos ni apps nuevas en Recomendado",
+      "description": "Quita consejos, accesos y apps destacadas de la sección Recomendado de Inicio. Tus archivos recientes siguen."
+    },
+    "ja": {
+      "title": "おすすめにヒントや新しいアプリを表示しない",
+      "description": "スタートの「おすすめ」からヒント、ショートカット、注目アプリを消します。最近使ったファイルは残ります。"
+    },
+    "tl": {
+      "title": "Walang tips at bagong app sa Recommended",
+      "description": "Inaalis ang tips, shortcut at featured na app sa Recommended ng Start. Mananatili ang mga recent file mo."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Core logic: no UI. Targets plain net10.0 so the tests run on any OS
+       (the real Windows registry is only touched through IRegistry). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>TweakSafe.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Every tweak is one JSON file under Tweaks/<category>/. They are embedded in the .exe. -->
+    <EmbeddedResource Include="Tweaks\**\*.json" LogicalName="tweak:%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Localization\*.json" LogicalName="lang:%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="TweakSafe.Tests" />
+  </ItemGroup>
+</Project>

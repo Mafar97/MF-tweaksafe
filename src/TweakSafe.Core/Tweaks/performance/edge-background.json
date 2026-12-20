@@ -1,0 +1,49 @@
+{
+  "id": "performance.edge-background",
+  "category": "performance",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "name": "StartupBoostEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    },
+    {
+      "key": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge",
+      "name": "BackgroundModeEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Edge não fica rodando escondido",
+      "description": "O Microsoft Edge para de iniciar com o Windows e de continuar aberto depois que você fecha.",
+      "whyModerate": "O Edge abre um pouco mais devagar, e edge://settings mostra \"Seu navegador é gerenciado pela sua organização\"."
+    },
+    "en": {
+      "title": "Stop Edge running in the background",
+      "description": "Microsoft Edge stops starting with Windows and staying open after you close it.",
+      "whyModerate": "Edge opens a bit slower, and edge://settings shows \"Your browser is managed by your organization\"."
+    },
+    "es": {
+      "title": "Que Edge no se ejecute oculto",
+      "description": "Microsoft Edge deja de iniciarse con Windows y de seguir abierto después de cerrarlo.",
+      "whyModerate": "Edge abre un poco más lento, y edge://settings muestra \"Tu organización administra tu explorador\"."
+    },
+    "ja": {
+      "title": "Edge をバックグラウンドで実行しない",
+      "description": "Microsoft Edge が Windows と同時に起動したり、閉じた後も動き続けたりしなくなります。",
+      "whyModerate": "Edge の起動が少し遅くなり、edge://settings に「お使いのブラウザーは組織によって管理されています」と表示されます。"
+    },
+    "tl": {
+      "title": "Huwag patakbuhin ang Edge sa background",
+      "description": "Hindi na sasabay ang Microsoft Edge sa pagbukas ng Windows at hindi na mananatiling bukas pagkasara mo.",
+      "whyModerate": "Bahagyang babagal ang pagbukas ng Edge, at ipapakita ng edge://settings ang \"Your browser is managed by your organization\"."
+    }
+  }
+}

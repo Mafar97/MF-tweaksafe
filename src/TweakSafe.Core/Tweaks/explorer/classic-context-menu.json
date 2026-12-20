@@ -1,0 +1,40 @@
+{
+  "id": "explorer.classic-context-menu",
+  "category": "explorer",
+  "risk": "safe",
+  "windows": {
+    "minBuild": 22000
+  },
+  "restart": "explorer",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Classes\\CLSID\\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\\InprocServer32",
+      "name": "",
+      "type": "string",
+      "value": "",
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Menu de clique direito completo",
+      "description": "Volta o menu do botão direito completo, sem precisar clicar em \"Mostrar mais opções\". Desfazer remove a chave criada."
+    },
+    "en": {
+      "title": "Full right-click menu",
+      "description": "Brings back the full right-click menu, no need to click \"Show more options\". Undo removes the key it created."
+    },
+    "es": {
+      "title": "Menú contextual completo",
+      "description": "Recupera el menú completo del clic derecho, sin pulsar \"Mostrar más opciones\". Deshacer quita la clave creada."
+    },
+    "ja": {
+      "title": "右クリック メニューをすべて表示",
+      "description": "「その他のオプションを確認」を押さなくても、従来の右クリック メニューが表示されます。元に戻すと作成したキーを削除します。"
+    },
+    "tl": {
+      "title": "Buong right-click menu",
+      "description": "Ibinabalik ang buong right-click menu, hindi na kailangang i-click ang \"Show more options\". Inaalis ng Undo ang key na ginawa nito."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "taskbar.end-task",
+  "category": "taskbar",
+  "risk": "safe",
+  "windows": {
+    "minBuild": 22631
+  },
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\TaskbarDeveloperSettings",
+      "name": "TaskbarEndTask",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Opção \"Finalizar tarefa\" na barra",
+      "description": "Adiciona \"Finalizar tarefa\" ao clique direito nos apps da barra de tarefas, para fechar um app travado sem abrir o Gerenciador."
+    },
+    "en": {
+      "title": "\"End task\" on the taskbar",
+      "description": "Adds \"End task\" to the right-click menu of taskbar apps, to close a frozen app without Task Manager."
+    },
+    "es": {
+      "title": "\"Finalizar tarea\" en la barra",
+      "description": "Agrega \"Finalizar tarea\" al clic derecho de las apps en la barra de tareas, para cerrar una app colgada sin el Administrador."
+    },
+    "ja": {
+      "title": "タスクバーに「タスクの終了」を追加",
+      "description": "タスクバーのアプリの右クリック メニューに「タスクの終了」を追加し、タスク マネージャーなしで固まったアプリを閉じられます。"
+    },
+    "tl": {
+      "title": "\"End task\" sa taskbar",
+      "description": "Nagdadagdag ng \"End task\" sa right-click ng mga app sa taskbar, para maisara ang naka-freeze na app nang walang Task Manager."
+    }
+  }
+}

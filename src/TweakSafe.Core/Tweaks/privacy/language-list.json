@@ -1,0 +1,38 @@
+{
+  "id": "privacy.language-list",
+  "category": "privacy",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Control Panel\\International\\User Profile",
+      "name": "HttpAcceptLanguageOptOut",
+      "type": "dword",
+      "value": 1,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Não compartilhar lista de idiomas com sites",
+      "description": "Sites deixam de ler a lista de idiomas do Windows para escolher conteúdo local."
+    },
+    "en": {
+      "title": "Don't share language list with websites",
+      "description": "Websites can no longer read your Windows language list to pick local content."
+    },
+    "es": {
+      "title": "No compartir la lista de idiomas con sitios web",
+      "description": "Los sitios web dejan de leer tu lista de idiomas de Windows para elegir contenido local."
+    },
+    "ja": {
+      "title": "言語リストを Web サイトと共有しない",
+      "description": "Web サイトが Windows の言語リストを読み取って地域向けコンテンツを選ぶことができなくなります。"
+    },
+    "tl": {
+      "title": "Huwag ibahagi ang listahan ng wika sa mga website",
+      "description": "Hindi na mababasa ng mga website ang listahan ng wika ng Windows para pumili ng lokal na content."
+    }
+  }
+}

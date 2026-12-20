@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Lets the project build on Linux/macOS CI too; it only runs on Windows. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>TweakSafe.App</RootNamespace>
+    <AssemblyName>MFTweakSafe</AssemblyName>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <!-- ThemeMode (Fluent) is marked experimental in WPF. -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <Description>MF TweakSafe: reversible Windows tweaks with 1-click undo</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TweakSafe.Core\TweakSafe.Core.csproj" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+</Project>

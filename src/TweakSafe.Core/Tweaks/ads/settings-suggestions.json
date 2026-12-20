@@ -1,0 +1,52 @@
+{
+  "id": "ads.settings-suggestions",
+  "category": "ads",
+  "risk": "safe",
+  "recommended": true,
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-338393Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-353694Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+      "name": "SubscribedContent-353696Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Sem conteúdo sugerido nas Configurações",
+      "description": "Remove sugestões e promoções que aparecem dentro do app Configurações."
+    },
+    "en": {
+      "title": "No suggested content in Settings",
+      "description": "Removes suggestions and promotions shown inside the Settings app."
+    },
+    "es": {
+      "title": "Sin contenido sugerido en Configuración",
+      "description": "Quita las sugerencias y promociones dentro de la app Configuración."
+    },
+    "ja": {
+      "title": "設定におすすめのコンテンツを表示しない",
+      "description": "設定アプリ内に表示される提案や宣伝を消します。"
+    },
+    "tl": {
+      "title": "Walang suggested content sa Settings",
+      "description": "Inaalis ang mga mungkahi at promosyon sa loob ng Settings app."
+    }
+  }
+}

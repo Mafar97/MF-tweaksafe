@@ -1,0 +1,42 @@
+{
+  "id": "privacy.online-speech",
+  "category": "privacy",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy",
+      "name": "HasAccepted",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar reconhecimento de fala online",
+      "description": "Sua voz deixa de ser enviada à nuvem da Microsoft para reconhecimento.",
+      "whyModerate": "A digitação por voz (Win+H) e outros recursos de fala online param de funcionar."
+    },
+    "en": {
+      "title": "Turn off online speech recognition",
+      "description": "Your voice is no longer sent to Microsoft's cloud for recognition.",
+      "whyModerate": "Voice typing (Win+H) and other online speech features stop working."
+    },
+    "es": {
+      "title": "Desactivar el reconocimiento de voz en línea",
+      "description": "Tu voz deja de enviarse a la nube de Microsoft para su reconocimiento.",
+      "whyModerate": "El dictado por voz (Win+H) y otras funciones de voz en línea dejan de funcionar."
+    },
+    "ja": {
+      "title": "オンライン音声認識をオフにする",
+      "description": "音声が認識のために Microsoft のクラウドへ送信されなくなります。",
+      "whyModerate": "音声入力 (Win+H) などのオンライン音声機能が使えなくなります。"
+    },
+    "tl": {
+      "title": "I-off ang online speech recognition",
+      "description": "Hindi na ipapadala ang boses mo sa cloud ng Microsoft para kilalanin.",
+      "whyModerate": "Hihinto ang voice typing (Win+H) at iba pang online na feature ng pagsasalita."
+    }
+  }
+}

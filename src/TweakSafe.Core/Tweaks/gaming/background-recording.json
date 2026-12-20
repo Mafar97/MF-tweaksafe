@@ -1,0 +1,49 @@
+{
+  "id": "gaming.background-recording",
+  "category": "gaming",
+  "risk": "moderate",
+  "restart": "none",
+  "changes": [
+    {
+      "key": "HKCU\\System\\GameConfigStore",
+      "name": "GameDVR_Enabled",
+      "type": "dword",
+      "value": 0,
+      "default": 1
+    },
+    {
+      "key": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+      "name": "AppCaptureEnabled",
+      "type": "dword",
+      "value": 0,
+      "default": null
+    }
+  ],
+  "text": {
+    "pt-BR": {
+      "title": "Desativar gravação de jogos em segundo plano",
+      "description": "Para a captura contínua da Xbox Game Bar, que pode custar alguns FPS.",
+      "whyModerate": "Gravar clipes com a Game Bar (Win+Alt+R e Win+Alt+G) para de funcionar."
+    },
+    "en": {
+      "title": "Turn off background game recording",
+      "description": "Stops Xbox Game Bar's continuous capture, which can cost a few FPS.",
+      "whyModerate": "Recording clips with Game Bar (Win+Alt+R and Win+Alt+G) stops working."
+    },
+    "es": {
+      "title": "Desactivar la grabación de juegos en segundo plano",
+      "description": "Detiene la captura continua de Xbox Game Bar, que puede costar algunos FPS.",
+      "whyModerate": "Grabar clips con Game Bar (Win+Alt+R y Win+Alt+G) deja de funcionar."
+    },
+    "ja": {
+      "title": "ゲームのバックグラウンド録画をオフにする",
+      "description": "Xbox Game Bar の常時キャプチャを止めます。FPS が少し上がることがあります。",
+      "whyModerate": "Game Bar でのクリップ録画 (Win+Alt+R、Win+Alt+G) が使えなくなります。"
+    },
+    "tl": {
+      "title": "I-off ang background recording ng laro",
+      "description": "Itinitigil ang tuloy-tuloy na capture ng Xbox Game Bar, na puwedeng magpababa ng ilang FPS.",
+      "whyModerate": "Hindi na gagana ang pag-record ng clip gamit ang Game Bar (Win+Alt+R at Win+Alt+G)."
+    }
+  }
+}
