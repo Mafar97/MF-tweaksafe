@@ -12,7 +12,7 @@ public partial class ReviewWindow : Window
 {
     public sealed record Group(string Title, bool IsModerate, IReadOnlyList<ReviewRow> Rows);
 
-    public ReviewWindow(IReadOnlyList<ReviewRow> rows, bool createRestorePoint)
+    public ReviewWindow(IReadOnlyList<ReviewRow> rows, int tweakCount, bool createRestorePoint)
     {
         InitializeComponent();
         Groups.ItemsSource = rows
@@ -20,7 +20,8 @@ public partial class ReviewWindow : Window
             .Select(g => new Group(g.Key, g.First().IsModerate, g.ToList()))
             .ToList();
         RestorePointBox.IsChecked = createRestorePoint;
-        ApplyButton.Content = $"{Loc.Instance["review.apply"]} ({rows.Count})";
+        ApplyButton.Content = Loc.Instance["review.apply"];
+        Summary.Text = Loc.Instance.Format("review.summary", tweakCount, rows.Count);
         Loaded += (_, _) => ApplyButton.Focus();
     }
 

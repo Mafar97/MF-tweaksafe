@@ -115,6 +115,9 @@ try {
     Select-Item $win $strings.'category.taskbar'
     Shot $win "03-taskbar"
 
+    Select-Item $win $strings.'category.gaming'
+    Shot $win "03b-gaming-moderate"
+
     Select-Item $win $strings.'nav.all'
     Invoke-Button $win $strings.'action.selectRecommended'
     Shot $win "04-recommended-selected"

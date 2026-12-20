@@ -63,6 +63,9 @@ public sealed class MainViewModel : ObservableObject
 
         TweaksView = CollectionViewSource.GetDefaultView(Tweaks);
         TweaksView.Filter = o => o is TweakItemViewModel t && IsVisible(t);
+        // Tweaks that don't apply to this Windows version go to the end of the list.
+        TweaksView.SortDescriptions.Add(new SortDescription(nameof(TweakItemViewModel.IsSupported), ListSortDirection.Descending));
+        if (TweaksView is ListCollectionView lcv) lcv.IsLiveSorting = false;
         UpdateCounts();
         LoadHistory();
 
@@ -191,7 +194,7 @@ public sealed class MainViewModel : ObservableObject
     private void UpdateCounts()
     {
         foreach (var n in NavItems)
-            n.Count = Tweaks.Count(t => t.IsSupported && (n.Category is null || t.Tweak.Category == n.Category));
+            n.Count = Tweaks.Count(t => n.Category is null || t.Tweak.Category == n.Category);
     }
 
     // ---------- Pending changes ----------
@@ -305,7 +308,8 @@ public sealed class MainViewModel : ObservableObject
             p.Key.ToString(), p.DisplayName,
             p.Current?.ToString() ?? L["review.absent"],
             p.New?.ToString() ?? L["review.absent"])).ToList();
-        var decision = _dialogs.Review(rows, _settings.CreateRestorePoint);
+        var tweakCount = actions.Count(a => plan.Any(p => p.TweakId == a.Tweak.Id));
+        var decision = _dialogs.Review(rows, tweakCount, _settings.CreateRestorePoint);
         if (decision is null) return;
         _settings.CreateRestorePoint = decision.CreateRestorePoint;
         _settings.Save();

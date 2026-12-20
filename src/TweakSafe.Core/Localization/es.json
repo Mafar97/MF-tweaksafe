@@ -75,7 +75,7 @@
   "history.values": "{0} valores del Registro",
   "history.regNote": "Cada copia también tiene un archivo .reg: puedes restaurarla con doble clic incluso sin la app.",
   "about.title": "Acerca de y seguridad",
-  "about.what": "MF TweakSafe solo cambia opciones del Registro que Windows ya tiene. No borra apps, no desactiva servicios y no descarga nada.",
+  "about.what": "MF TweakSafe solo cambia opciones del Registro que Windows ya tiene. No borra apps ni desactiva servicios, y solo se conecta a internet para buscar sus propias actualizaciones (se puede desactivar).",
   "about.never": "Nunca toca:",
   "about.neverList": "Microsoft Defender y Seguridad de Windows • Windows Update • Control de cuentas de usuario (UAC) y SmartScreen • Firewall y BitLocker • Controladores, servicios y arranque (HKLM\\SYSTEM) • Apps instaladas y Microsoft Store • Asociaciones de archivos • Restaurar sistema",
   "about.levels": "Solo hay dos niveles: Seguro y Moderado. Cada ajuste Moderado dice qué pierdes antes de aplicarlo.",
@@ -104,5 +104,6 @@
   "update.autoCheck": "Buscar actualizaciones al abrir la app",
   "update.privacy": "Solo consulta la página de versiones del proyecto en GitHub. No se envía ningún dato de tu PC. La descarga se comprueba con su hash SHA-256 antes de instalar.",
   "nav.menu": "Menú",
-  "nav.categories": "Categorías de ajustes"
+  "nav.categories": "Categorías de ajustes",
+  "review.summary": "{0} ajustes · {1} valores del Registro"
 }

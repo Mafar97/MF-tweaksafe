@@ -75,7 +75,7 @@
   "history.values": "レジストリ値 {0} 個",
   "history.regNote": "各バックアップには .reg ファイルもあり、アプリがなくてもダブルクリックで復元できます。",
   "about.title": "概要と安全性",
-  "about.what": "MF TweakSafe は Windows に元からあるレジストリ設定だけを変更します。アプリの削除、サービスの停止、ダウンロードは一切行いません。",
+  "about.what": "MF TweakSafe は Windows に元からあるレジストリ設定だけを変更します。アプリの削除やサービスの停止は行わず、インターネットへの接続は自身の更新確認のみです (オフにできます)。",
   "about.never": "変更しないもの:",
   "about.neverList": "Microsoft Defender と Windows セキュリティ • Windows Update • ユーザー アカウント制御 (UAC) と SmartScreen • ファイアウォールと BitLocker • ドライバー、サービス、起動 (HKLM\\SYSTEM) • インストール済みアプリと Microsoft Store • ファイルの関連付け • システムの復元",
   "about.levels": "レベルは「安全」と「中程度」の 2 つだけです。中程度の調整は、適用前に何が使えなくなるかを表示します。",
@@ -104,5 +104,6 @@
   "update.autoCheck": "アプリ起動時に更新を確認する",
   "update.privacy": "GitHub のリリース ページを確認するだけで、PC の情報は送信しません。ダウンロードしたファイルはインストール前に SHA-256 ハッシュで検証されます。",
   "nav.menu": "メニュー",
-  "nav.categories": "調整のカテゴリ"
+  "nav.categories": "調整のカテゴリ",
+  "review.summary": "{0} 件の調整 · レジストリ値 {1} 個"
 }

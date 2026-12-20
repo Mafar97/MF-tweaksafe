@@ -75,7 +75,7 @@
   "history.values": "{0} registry values",
   "history.regNote": "Each backup also has a .reg file: you can restore it with a double-click even without the app.",
   "about.title": "About and safety",
-  "about.what": "MF TweakSafe only changes registry settings Windows already has. It doesn't remove apps, disable services or download anything.",
+  "about.what": "MF TweakSafe only changes registry settings Windows already has. It doesn't remove apps or disable services, and it only goes online to check for its own updates (you can turn that off).",
   "about.never": "Never touches:",
   "about.neverList": "Microsoft Defender and Windows Security • Windows Update • User Account Control (UAC) and SmartScreen • Firewall and BitLocker • Drivers, services and boot (HKLM\\SYSTEM) • Installed apps and the Microsoft Store • File associations • System Restore",
   "about.levels": "There are only two levels: Safe and Moderate. Every Moderate tweak tells you what you lose before you apply it.",
@@ -104,5 +104,6 @@
   "update.autoCheck": "Check for updates when the app opens",
   "update.privacy": "It only reads the project's GitHub Releases page. No data about your PC is sent. The download is checked against its SHA-256 hash before installing.",
   "nav.menu": "Menu",
-  "nav.categories": "Tweak categories"
+  "nav.categories": "Tweak categories",
+  "review.summary": "{0} tweaks · {1} registry values"
 }

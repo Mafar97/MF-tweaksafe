@@ -9,6 +9,6 @@ public sealed record ReviewRow(string TweakTitle, bool IsModerate, string Key, s
 /// <summary>Windows the view model can open, kept behind an interface so the logic does not depend on WPF windows.</summary>
 public interface IDialogs
 {
-    ReviewDecision? Review(IReadOnlyList<ReviewRow> rows, bool createRestorePointDefault);
+    ReviewDecision? Review(IReadOnlyList<ReviewRow> rows, int tweakCount, bool createRestorePointDefault);
     bool Confirm(string message);
 }

@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using System.Windows;
+using System.Windows.Controls;
 using System.Windows.Input;
 using TweakSafe.App.ViewModels;
 
@@ -25,6 +26,27 @@ public partial class MainWindow : Window, IDialogs
         InputBindings.Add(new KeyBinding(ApplicationCommands.Find, Key.F, ModifierKeys.Control));
     }
 
+    /// <summary>Fits the window on small screens (the default size is larger than 1366×768 minus the taskbar).</summary>
+    protected override void OnSourceInitialized(EventArgs e)
+    {
+        base.OnSourceInitialized(e);
+        var area = SystemParameters.WorkArea;
+        Width = Math.Min(Width, area.Width - 32);
+        Height = Math.Min(Height, area.Height - 32);
+        MinWidth = Math.Min(MinWidth, Width);
+        MinHeight = Math.Min(MinHeight, Height);
+        Left = area.Left + (area.Width - Width) / 2;
+        Top = area.Top + (area.Height - Height) / 2;
+    }
+
+    /// <summary>The menu is two lists (categories, and history/about); only one item may look selected.</summary>
+    private void OnNavSelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (e.AddedItems.Count == 0) return;
+        var other = ReferenceEquals(sender, MainNav) ? FooterNav : MainNav;
+        other.SelectedItem = null;
+    }
+
     protected override void OnClosing(CancelEventArgs e)
     {
         if (!_vm.IsExiting && (_vm.IsBusy || !_vm.ConfirmClose()))
@@ -32,9 +54,9 @@ public partial class MainWindow : Window, IDialogs
         base.OnClosing(e);
     }
 
-    public ReviewDecision? Review(IReadOnlyList<ReviewRow> rows, bool createRestorePointDefault)
+    public ReviewDecision? Review(IReadOnlyList<ReviewRow> rows, int tweakCount, bool createRestorePointDefault)
     {
-        var dialog = new ReviewWindow(rows, createRestorePointDefault) { Owner = this };
+        var dialog = new ReviewWindow(rows, tweakCount, createRestorePointDefault) { Owner = this };
         return dialog.ShowDialog() == true ? new ReviewDecision(dialog.CreateRestorePoint) : null;
     }
 
