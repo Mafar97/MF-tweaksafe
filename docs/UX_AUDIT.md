@@ -71,7 +71,7 @@ No user interviews yet. Recommended prompts for the first Reddit feedback round:
 
 ## Conditions for ship
 1. Make the repository public (also required for the in-app updater to see releases).
-2. Publish the first release by pushing a `v0.1.0` tag, and state in the post that the .exe is unsigned and built by GitHub Actions, with SHA-256 sums.
+2. Publish releases by bumping `<Version>` in `Directory.Build.props` (the Release workflow builds and attaches the .exe), and state in the post that the .exe is unsigned and built by GitHub Actions, with SHA-256 sums.
 3. Try it once on a real Windows 11 PC: apply "Select recommended", restart Explorer, then "Restore everything to original".
 
 ## Confidence and gaps
