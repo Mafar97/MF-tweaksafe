@@ -14,7 +14,7 @@ public sealed class AppSettings
     public bool CheckForUpdates { get; set; } = true;
 
     private static string FilePath => Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MF TweakSafe", "settings.json");
+        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MFR TweakSafe", "settings.json");
 
     public static AppSettings Load()
     {

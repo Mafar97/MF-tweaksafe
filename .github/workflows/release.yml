@@ -55,9 +55,9 @@ jobs:
             dotnet publish src/TweakSafe.App -c Release -r $rid --self-contained `
               -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
               -p:EnableCompressionInSingleFile=true -p:DebugType=none -p:Version=$version -o "out/$rid"
-            Copy-Item "out/$rid/MFTweakSafe.exe" "MFTweakSafe-$version-$rid.exe"
+            Copy-Item "out/$rid/MFRTweakSafe.exe" "MFRTweakSafe-$version-$rid.exe"
           }
-          Get-FileHash MFTweakSafe-*.exe -Algorithm SHA256 |
+          Get-FileHash MFRTweakSafe-*.exe -Algorithm SHA256 |
             ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } |
             Set-Content -Encoding ascii SHA256SUMS.txt
           Get-Content SHA256SUMS.txt
@@ -68,6 +68,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: >
-          gh release create "v${{ steps.version.outputs.version }}" MFTweakSafe-*.exe SHA256SUMS.txt
+          gh release create "v${{ steps.version.outputs.version }}" MFRTweakSafe-*.exe SHA256SUMS.txt
           --target "${{ github.sha }}"
-          --title "MF TweakSafe v${{ steps.version.outputs.version }}" --generate-notes
+          --title "MFR TweakSafe v${{ steps.version.outputs.version }}" --generate-notes

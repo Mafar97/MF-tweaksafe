@@ -75,6 +75,6 @@ public partial class MainWindow : Window, IDialogs
     }
 
     public bool Confirm(string message) =>
-        MessageBox.Show(this, message, "MF TweakSafe", MessageBoxButton.YesNo, MessageBoxImage.Question,
+        MessageBox.Show(this, message, "MFR TweakSafe", MessageBoxButton.YesNo, MessageBoxImage.Question,
             MessageBoxResult.No) == MessageBoxResult.Yes;
 }

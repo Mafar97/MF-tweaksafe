@@ -5,7 +5,7 @@ namespace TweakSafe.Core.Engine;
 
 /// <summary>
 /// Keeps snapshots as JSON files (plus a .reg twin) in a folder, by default
-/// %LOCALAPPDATA%\MF TweakSafe\snapshots. Nothing is ever sent anywhere.
+/// %LOCALAPPDATA%\MFR TweakSafe\snapshots. Nothing is ever sent anywhere.
 /// </summary>
 public sealed class SnapshotStore
 {
@@ -23,8 +23,28 @@ public sealed class SnapshotStore
         Directory.CreateDirectory(folder);
     }
 
+    /// <summary>
+    /// Version 0.1 was called "MF TweakSafe" and kept its data in %LOCALAPPDATA%\MF TweakSafe.
+    /// Moves that folder to the new name once, so backups and settings are not lost.
+    /// </summary>
+    public static void MigrateLegacyFolder()
+    {
+        var root = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+        var legacy = Path.Combine(root, "MF TweakSafe");
+        var current = Path.Combine(root, "MFR TweakSafe");
+        try
+        {
+            if (Directory.Exists(legacy) && !Directory.Exists(current))
+                Directory.Move(legacy, current);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            // Leave the old folder alone; the app simply starts with an empty history.
+        }
+    }
+
     public static string DefaultFolder => Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MF TweakSafe", "snapshots");
+        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MFR TweakSafe", "snapshots");
 
     public void Save(Snapshot snapshot)
     {

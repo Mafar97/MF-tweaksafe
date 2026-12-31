@@ -29,6 +29,7 @@ public sealed class MainViewModel : ObservableObject
     public MainViewModel(IDialogs dialogs)
     {
         _dialogs = dialogs;
+        SnapshotStore.MigrateLegacyFolder();
         _settings = AppSettings.Load();
         L.Language = _settings.Language;
         _safeOnly = _settings.SafeOnly;
@@ -323,7 +324,7 @@ public sealed class MainViewModel : ObservableObject
             if (decision.CreateRestorePoint)
             {
                 BusyText = L["busy.restorePoint"];
-                var (outcome, detail) = await RestorePointService.CreateAsync("MF TweakSafe");
+                var (outcome, detail) = await RestorePointService.CreateAsync("MFR TweakSafe");
                 if (outcome == RestorePointOutcome.Failed && !_dialogs.Confirm(L.Format("rp.failed", detail)))
                     return;
                 rpNote = outcome switch

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-    <img src="assets/wordmark.svg" alt="MF TweakSafe" width="520">
+    <img src="assets/wordmark.svg" alt="MFR TweakSafe" width="520">
   </picture>
 </p>
 
@@ -18,7 +18,7 @@
 
 ---
 
-A maioria dos "debloaters" assusta: roda um script, muda centenas de coisas e não tem volta. O **MF TweakSafe** faz o contrário:
+A maioria dos "debloaters" assusta: roda um script, muda centenas de coisas e não tem volta. O **MFR TweakSafe** faz o contrário:
 
 - **Ligar uma chave não muda nada na hora.** Você escolhe os ajustes e *Revisar e aplicar* mostra cada valor do Registro que vai mudar, com o valor atual e o novo (uma simulação).
 - **Um backup é salvo antes de qualquer escrita**, em JSON e em um arquivo `.reg` que você restaura com dois cliques, mesmo sem o app.
@@ -63,9 +63,9 @@ Não existe nível "Avançado". Se um ajuste pode quebrar algo, ele não entra.
 
 ## Baixar
 
-Baixe `MFTweakSafe-<versão>-win-x64.exe` em [Releases](../../releases/latest), confira o hash com `Get-FileHash` contra o `SHA256SUMS.txt` e execute. Ele pede administrador porque alguns ajustes valem para o PC todo (`HKLM`) e para criar o ponto de restauração. O `.exe` ainda não é assinado, então o SmartScreen pode avisar ("Mais informações → Executar assim mesmo").
+Baixe `MFRTweakSafe-<versão>-win-x64.exe` em [Releases](../../releases/latest), confira o hash com `Get-FileHash` contra o `SHA256SUMS.txt` e execute. Ele pede administrador porque alguns ajustes valem para o PC todo (`HKLM`) e para criar o ponto de restauração. O `.exe` ainda não é assinado, então o SmartScreen pode avisar ("Mais informações → Executar assim mesmo").
 
-Backups ficam em `%LOCALAPPDATA%\MF TweakSafe\snapshots\`.
+Backups ficam em `%LOCALAPPDATA%\MFR TweakSafe\snapshots\`.
 
 Idiomas: Português (padrão), English, Español, 日本語 e Tagalog.
 

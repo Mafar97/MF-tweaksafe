@@ -20,7 +20,7 @@ public partial class App : Application
     {
         // Every registry write is already protected by a snapshot and rollback inside the engine;
         // this only keeps the window alive and tells the user what happened.
-        MessageBox.Show(Loc.Instance.Format("error.unexpected", e.Exception.Message), "MF TweakSafe",
+        MessageBox.Show(Loc.Instance.Format("error.unexpected", e.Exception.Message), "MFR TweakSafe",
             MessageBoxButton.OK, MessageBoxImage.Error);
         e.Handled = true;
     }

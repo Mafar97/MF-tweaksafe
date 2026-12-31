@@ -6,7 +6,7 @@ Suggested subreddits: r/Windows11, r/Windows10, r/software, r/opensource. Read e
 
 **Body:**
 
-I got tired of debloat scripts that change hundreds of things with no way back, so I built **MF TweakSafe**:
+I got tired of debloat scripts that change hundreds of things with no way back, so I built **MFR TweakSafe**:
 
 - You flip switches, then a review screen shows **every registry value** that will change (current → new) before anything is written.
 - A snapshot (JSON + a `.reg` you can double-click) is saved **before** each apply. Undo is one click, or "restore everything to original".

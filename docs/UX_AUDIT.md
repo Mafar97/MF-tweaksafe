@@ -1,4 +1,4 @@
-# UX audit: MF TweakSafe v0.1
+# UX audit: MFR TweakSafe v0.1
 
 ## Goal
 Check that a first-time user can understand, apply and undo tweaks safely, and that the app is ready to show on Reddit.

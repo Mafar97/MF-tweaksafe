@@ -4,7 +4,7 @@
 
 48 tweaks: 33 Safe, 15 Moderate. ⭐ = part of "Select recommended".
 
-Turning a tweak **off** restores the value that was there before MF TweakSafe first changed it (from the snapshot). Without a snapshot it falls back to the Windows default listed below (`absent` means the value is deleted).
+Turning a tweak **off** restores the value that was there before MFR TweakSafe first changed it (from the snapshot). Without a snapshot it falls back to the Windows default listed below (`absent` means the value is deleted).
 
 ## Privacy
 

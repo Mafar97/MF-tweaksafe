@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-    <img src="assets/wordmark.svg" alt="MF TweakSafe" width="520">
+    <img src="assets/wordmark.svg" alt="MFR TweakSafe" width="520">
   </picture>
 </p>
 
@@ -19,7 +19,7 @@
 ---
 
 Most "debloaters" are scary: they run a script, change hundreds of things, and there is no way back.
-**MF TweakSafe** does the opposite:
+**MFR TweakSafe** does the opposite:
 
 - **Nothing happens when you flip a switch.** You pick tweaks, then *Review and apply* shows every registry value that will change, with its current and new value (a dry run).
 - **A snapshot is saved before anything is written**, as JSON plus a `.reg` file you can double-click to restore even without the app.
@@ -85,8 +85,8 @@ Japanese and Tagalog translations may have mistakes: PRs welcome.
 
 ## Download and verify
 
-1. Get `MFTweakSafe-<version>-win-x64.exe` (or `-arm64`) from [Releases](../../releases/latest).
-2. Check the hash: `Get-FileHash .\MFTweakSafe-*.exe` should match `SHA256SUMS.txt`.
+1. Get `MFRTweakSafe-<version>-win-x64.exe` (or `-arm64`) from [Releases](../../releases/latest).
+2. Check the hash: `Get-FileHash .\MFRTweakSafe-*.exe` should match `SHA256SUMS.txt`.
 3. Run it. It asks for administrator rights because some tweaks are machine-wide (`HKLM`) and to create the restore point.
 
 The `.exe` is built by [GitHub Actions](.github/workflows/release.yml) straight from this source. It is not code-signed yet, so SmartScreen may warn you ("More info → Run anyway"). Prefer to build it yourself:
@@ -102,7 +102,7 @@ Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download).
 
 ## Where are my backups?
 
-`%LOCALAPPDATA%\MF TweakSafe\snapshots\` — one `.json` and one `.reg` per change. Delete the folder whenever you like; it only affects undo history.
+`%LOCALAPPDATA%\MFR TweakSafe\snapshots\` — one `.json` and one `.reg` per change. Delete the folder whenever you like; it only affects undo history.
 
 > Note: tweaks under `HKCU` apply to the account that runs the app. If you elevate with a *different* admin account, they apply to that account.
 

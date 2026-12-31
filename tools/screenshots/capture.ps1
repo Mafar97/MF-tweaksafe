@@ -1,9 +1,9 @@
 <#
-  Takes screenshots of MF TweakSafe for the README and for UX review.
+  Takes screenshots of MFR TweakSafe for the README and for UX review.
   Used by the "screenshots" GitHub Actions job. It only clicks "Select recommended"
   and opens the review window; it never clicks Apply, so nothing is written to the registry.
 
-  Usage: ./capture.ps1 -Exe path\to\MFTweakSafe.exe -Out screenshots -Language en
+  Usage: ./capture.ps1 -Exe path\to\MFRTweakSafe.exe -Out screenshots -Language en
 #>
 param(
     [Parameter(Mandatory)] [string] $Exe,
@@ -14,7 +14,7 @@ $ErrorActionPreference = "Stop"
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 
 New-Item -ItemType Directory -Force -Path $Out | Out-Null
-$settingsDir = Join-Path $env:LOCALAPPDATA "MF TweakSafe"
+$settingsDir = Join-Path $env:LOCALAPPDATA "MFR TweakSafe"
 New-Item -ItemType Directory -Force -Path $settingsDir | Out-Null
 # FirstRunDone=false so the welcome banner is visible in the first shot.
 @{ Language = $Language; SafeOnly = $false; CreateRestorePoint = $true; FirstRunDone = $false } |
@@ -40,7 +40,7 @@ function Find-OtherWindow([int] $processId, [int] $timeoutSec = 20) {
     while ((Get-Date) -lt $deadline) {
         $cond = New-Object System.Windows.Automation.PropertyCondition($AE::ProcessIdProperty, $processId)
         foreach ($w in $AE::RootElement.FindAll($TS::Children, $cond)) {
-            if ($w.Current.Name -ne "MF TweakSafe" -or $w.Current.ClassName -eq "#32770") { return $w }
+            if ($w.Current.Name -ne "MFR TweakSafe" -or $w.Current.ClassName -eq "#32770") { return $w }
         }
         # Owned dialogs can also appear as children of the main window.
         foreach ($w in $script:win.FindAll($TS::Children, (New-Object System.Windows.Automation.PropertyCondition($AE::ControlTypeProperty, [System.Windows.Automation.ControlType]::Window)))) {
@@ -104,7 +104,7 @@ $strings = Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot "..\..\src\T
 
 $proc = Start-Process -FilePath $Exe -PassThru
 try {
-    $script:win = Find-Window "MF TweakSafe"
+    $script:win = Find-Window "MFR TweakSafe"
     $win = $script:win
     $win.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).SetWindowVisualState("Normal")
     Shot $win "01-welcome"

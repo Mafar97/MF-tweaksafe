@@ -3,8 +3,8 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:loc="clr-namespace:TweakSafe.Core.Localization;assembly=TweakSafe.Core"
         xmlns:vm="clr-namespace:TweakSafe.App.ViewModels"
-        Title="MF TweakSafe"
-        Icon="/MFTweakSafe;component/Assets/logo.png"
+        Title="MFR TweakSafe"
+        Icon="/MFRTweakSafe;component/Assets/logo.png"
         Width="1180" Height="780" MinWidth="880" MinHeight="580"
         WindowStartupLocation="CenterScreen">
 
@@ -21,11 +21,11 @@
         <!-- ================= Left menu ================= -->
         <DockPanel Grid.Column="0" Background="{DynamicResource LayerOnMicaBaseAltFillColorDefaultBrush}">
             <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="20,20,16,16">
-                <Image Source="/MFTweakSafe;component/Assets/logo.png" Width="36" Height="36"
-                       RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="MF TweakSafe" />
+                <Image Source="/MFRTweakSafe;component/Assets/logo.png" Width="36" Height="36"
+                       RenderOptions.BitmapScalingMode="HighQuality" AutomationProperties.Name="MFR TweakSafe" />
                 <StackPanel Margin="10,0,0,0" VerticalAlignment="Center" Width="190">
                     <TextBlock FontSize="17" FontWeight="SemiBold">
-                        <Run Text="MF" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" FontWeight="Bold" />
+                        <Run Text="MFR" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" FontWeight="Bold" />
                         <Run Text="TweakSafe" />
                     </TextBlock>
                     <TextBlock FontSize="12" Style="{StaticResource Secondary}"
@@ -380,11 +380,11 @@
                           Visibility="{Binding IsAboutPage, Converter={StaticResource BoolToVis}}">
                 <StackPanel MaxWidth="760" HorizontalAlignment="Left">
                     <StackPanel Orientation="Horizontal">
-                        <Image Source="/MFTweakSafe;component/Assets/logo.png" Width="64" Height="64" RenderOptions.BitmapScalingMode="HighQuality"
-                               AutomationProperties.Name="MF TweakSafe" />
+                        <Image Source="/MFRTweakSafe;component/Assets/logo.png" Width="64" Height="64" RenderOptions.BitmapScalingMode="HighQuality"
+                               AutomationProperties.Name="MFR TweakSafe" />
                         <StackPanel Margin="16,0,0,0" VerticalAlignment="Center">
                             <TextBlock FontSize="26" FontWeight="SemiBold">
-                                <Run Text="MF" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" FontWeight="Bold" />
+                                <Run Text="MFR" Foreground="{DynamicResource AccentTextFillColorPrimaryBrush}" FontWeight="Bold" />
                                 <Run Text="TweakSafe" />
                             </TextBlock>
                             <TextBlock Style="{StaticResource Secondary}">

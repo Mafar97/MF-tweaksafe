@@ -20,7 +20,7 @@ sb.AppendLine();
 sb.AppendLine($"{catalog.Tweaks.Count} tweaks: {catalog.Tweaks.Count(t => t.Risk == RiskLevel.Safe)} Safe, " +
               $"{catalog.Tweaks.Count(t => t.Risk == RiskLevel.Moderate)} Moderate. ⭐ = part of \"Select recommended\".");
 sb.AppendLine();
-sb.AppendLine("Turning a tweak **off** restores the value that was there before MF TweakSafe first changed it " +
+sb.AppendLine("Turning a tweak **off** restores the value that was there before MFR TweakSafe first changed it " +
               "(from the snapshot). Without a snapshot it falls back to the Windows default listed below " +
               "(`absent` means the value is deleted).");
 sb.AppendLine();

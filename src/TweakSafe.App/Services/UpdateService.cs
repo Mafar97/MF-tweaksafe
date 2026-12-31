@@ -28,7 +28,7 @@ public static class UpdateService
     private static HttpClient CreateClient()
     {
         var c = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
-        c.DefaultRequestHeaders.UserAgent.ParseAdd("MFTweakSafe-updater");
+        c.DefaultRequestHeaders.UserAgent.ParseAdd("MFRTweakSafe-updater");
         c.DefaultRequestHeaders.Accept.ParseAdd("application/vnd.github+json");
         return c;
     }

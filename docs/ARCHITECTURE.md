@@ -9,7 +9,7 @@ src/
     Safety/SafetyGuard.cs      What may never be touched. Checked at load and before every write.
     Engine/
       TweakEngine.cs           Plan (dry run) → safety check → snapshot to disk → write → rollback on error.
-      SnapshotStore.cs         Snapshots as JSON in %LOCALAPPDATA%\MF TweakSafe\snapshots.
+      SnapshotStore.cs         Snapshots as JSON in %LOCALAPPDATA%\MFR TweakSafe\snapshots.
       RegFileWriter.cs         The .reg twin of each snapshot.
     Platform/
       IRegistry.cs             The only door to the registry.

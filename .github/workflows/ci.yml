@@ -33,14 +33,14 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: MFTweakSafe-win-x64
-          path: publish/MFTweakSafe.exe
+          name: MFRTweakSafe-win-x64
+          path: publish/MFRTweakSafe.exe
 
       - name: Screenshots (no changes are applied)
         shell: pwsh
         run: |
-          ./tools/screenshots/capture.ps1 -Exe publish/MFTweakSafe.exe -Out screenshots/en -Language en
-          ./tools/screenshots/capture.ps1 -Exe publish/MFTweakSafe.exe -Out screenshots/pt-BR -Language pt-BR
+          ./tools/screenshots/capture.ps1 -Exe publish/MFRTweakSafe.exe -Out screenshots/en -Language en
+          ./tools/screenshots/capture.ps1 -Exe publish/MFRTweakSafe.exe -Out screenshots/pt-BR -Language pt-BR
 
       - uses: actions/upload-artifact@v4
         if: always()

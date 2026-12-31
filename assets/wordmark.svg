@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200">
-  <title>MF TweakSafe</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 200" width="820" height="200">
+  <title>MFR TweakSafe</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2563EB"/>
@@ -8,11 +8,13 @@
   </defs>
   <g transform="translate(20 20) scale(0.625)">
     <rect width="256" height="256" rx="56" fill="url(#bg)"/>
-    <path d="M128 34 L202 62 V120 C202 168 170 204 128 222 C86 204 54 168 54 120 V62 Z" fill="#FFFFFF"/>
-    <rect x="80" y="104" width="96" height="48" rx="24" fill="#1D4ED8"/>
-    <circle cx="152" cy="128" r="17" fill="#FFFFFF"/>
+  <path d="M128 30 L204 58 V118 C204 168 171 205 128 224 C85 205 52 168 52 118 V58 Z" fill="#FFFFFF"/>
+  <rect x="86" y="78" width="84" height="42" rx="21" fill="#1D4ED8"/>
+  <circle cx="149" cy="99" r="15" fill="#FFFFFF"/>
+  <text x="128" y="166" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif"
+        font-size="40" font-weight="800" letter-spacing="0.5" fill="#1D4ED8">MFR</text>
   </g>
-  <text x="208" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="72" font-weight="800" fill="#2563EB">MF</text>
-  <text x="330" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="72" font-weight="600" fill="#0F172A">TweakSafe</text>
+  <text x="208" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="72" font-weight="800" fill="#2563EB">MFR</text>
+  <text x="384" y="122" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="72" font-weight="600" fill="#0F172A">TweakSafe</text>
   <text x="211" y="160" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="500" fill="#64748B">Reversible Windows tweaks · 1-click undo</text>
 </svg>
